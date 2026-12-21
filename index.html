@@ -80,7 +80,7 @@ button:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
 
 <!-- ================= HOME ================= -->
 <style>
-#home{padding:60px 56px 40px;display:flex;flex-direction:column}
+#home{padding:60px 56px 60px;display:flex;flex-direction:column}
 .hhead{display:flex;align-items:center;gap:16px}
 .mini{display:flex;gap:10px}.mini .coin{width:74px;height:74px;animation:none;transform:none!important;box-shadow:0 0 0 3px #ecd58c,0 8px 18px rgba(11,31,75,.3)}.mini .coin.big{width:92px;height:92px;box-shadow:0 0 0 4px #d4a017,0 8px 20px rgba(11,31,75,.35)}
 .hero{flex:none;margin-top:40px;padding:44px 48px;position:relative;overflow:hidden;background:linear-gradient(120deg,#0b1f4b,#1e3a8a);color:#fff;border:2px solid #d4a017}.hero .gold{color:#f6d56b}.hero p{color:#c7d2fe!important}
@@ -88,20 +88,22 @@ button:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
 .hero .badge{display:inline-block;padding:6px 22px;border-radius:999px;background:var(--goldg);color:#0b1f4b;font:600 26px "Prompt";margin-bottom:18px}
 .hero .ring{position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;border:30px solid rgba(246,195,67,.18)}
 .grid{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;perspective:1600px}
-.tile{position:relative;height:270px;padding:36px;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;transform-style:preserve-3d;transition:transform .35s,box-shadow .35s;overflow:hidden;animation:rise .8s both}
+.tile{position:relative;height:250px;padding:36px;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;transform-style:preserve-3d;transition:transform .35s,box-shadow .35s;overflow:hidden;animation:rise .8s both}
 .tile:active{transform:scale(.96) rotateX(6deg)}
 .tile .big3d{position:absolute;right:28px;top:28px;width:120px;height:120px;border-radius:32px;display:grid;place-items:center;font-size:64px;color:#fff;transform:translateZ(60px) rotate(-8deg);box-shadow:0 20px 30px -12px rgba(11,31,75,.55),inset 0 2px 0 rgba(255,255,255,.5),0 0 0 3px #fff,0 0 0 5px #ecd58c}
 .tile h3{font-size:40px;font-weight:600;transform:translateZ(30px)}.tile small{color:var(--mute);font-size:24px;transform:translateZ(20px)}
 .tile .n{position:absolute;left:36px;top:30px;font:800 30px "Prompt";color:rgba(184,134,11,.55)}
 .tile.wide{background:linear-gradient(130deg,#fff8de,#f3d77a);border-color:#d4a017}
 @keyframes rise{from{opacity:0;transform:translateY(60px) rotateX(-20deg)}}
-.foot{margin-top:auto;text-align:center;color:var(--mute);font-size:24px}
+.foot{margin-top:auto;text-align:center;color:var(--mute);font-size:22px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.backhome{display:flex;align-items:center;gap:14px;padding:18px 48px;border-radius:999px;background:linear-gradient(90deg,#0b1f4b,#1e40af);color:#f6d56b;font:600 30px "Prompt";box-shadow:0 14px 30px -12px rgba(11,31,75,.7),0 0 0 3px #d4a017}
+.backhome .ic{font-size:36px}
 </style>
 <section id="home" class="scr">
   <div class="hhead"><div class="mini" id="mini"></div><div style="margin-left:auto;text-align:right"><div class="pr" style="font-weight:600;font-size:30px">สารสาสน์ 5 โรงเรียน</div><div style="color:var(--mute);font-size:24px">ปีการศึกษา 2569</div></div></div>
   <div class="hero glass"><div class="ring"></div><span class="badge">EP.2 ไม่ให้ความสำคัญกับการเรียน</span><h2>เลือกหัวข้อที่สนใจ<br>แล้ว<span class="gold">แตะ</span>เพื่อสำรวจ</h2><p>มองพฤติกรรมเป็น “สัญญาณขอความช่วยเหลือ” ไม่ใช่ “ความขี้เกียจ”</p></div>
   <div class="grid" id="menu"></div>
-  <div class="foot">กลับหน้าแรกอัตโนมัติเมื่อไม่มีการใช้งาน 2 นาที</div>
+  <div class="foot"><button class="backhome" data-go="attract"><span class="ic" data-i="house"></span>กลับสู่หน้าแรก</button><div>กลับหน้าแรกอัตโนมัติเมื่อไม่มีการใช้งาน 2 นาที</div></div>
 </section>
 
 <!-- ================= CONTENT SHELL ================= -->
