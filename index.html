@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EP.2 สัมพันธภาพ 4 ด้าน</title>
+<meta name="claude:search" content="Interactive kiosk presentation for a portrait 1080x1920 TV about school student care using four-way relationships for students who do not value learning (EP.2). Visitors tap 3D cards to explore student counts, plans, a six-step process, behavior guidance, case studies with photos, an interactive observation form and a quiz. Dark navy and gold glass design with an animated attract screen of activity photos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--deep:#0b1f4b;--blue:#1e3a8a;--sky:#2563eb;--gold:#b8860b;--gold2:#c9a227;--goldg:linear-gradient(135deg,#f9e28b,#d4a017 55%,#a8780a);--ink:#0b1f4b;--mute:#5b6b8c;--glass:#f4f6fb;--line:rgba(201,162,39,.4);--red:#ff6b6b;--green:#34d399;--orange:#fb923c}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#e6eaf3;overflow:hidden;color:var(--ink);font:28px/1.5 "IBM Plex Sans Thai","Prompt",sans-serif;user-select:none}
+h1,h2,h3,h4,.pr{font-family:"Prompt",sans-serif;margin:0;line-height:1.15}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+button:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
+#stage{position:absolute;left:50%;top:50%;width:1080px;height:1920px;transform:translate(-50%,-50%) scale(var(--s,1));overflow:hidden;background:radial-gradient(1000px 800px at 0% 0%,#e7edff 0,transparent 60%),radial-gradient(900px 800px at 100% 100%,#fff3d1 0,transparent 60%),#fff;perspective:2200px}
+#stage:after{content:'';position:absolute;inset:18px;border:2px solid rgba(201,162,39,.45);border-radius:40px;pointer-events:none;z-index:20}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.18;animation:drift 18s ease-in-out infinite alternate;pointer-events:none}
+@keyframes drift{to{transform:translate(80px,-120px) scale(1.15)}}
+.scr{position:absolute;inset:0;opacity:0;visibility:hidden;transform:rotateY(-14deg) translateZ(-260px);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1),visibility .8s;transform-style:preserve-3d}
+.scr.on{opacity:1;visibility:visible;transform:none}
+.glass{background:linear-gradient(150deg,#fff 40%,#f6f8fe);border:1px solid var(--line);border-radius:36px;box-shadow:0 26px 50px -26px rgba(11,31,75,.45),0 2px 0 rgba(201,162,39,.15),inset 0 1px 0 #fff}
+.gold{color:var(--gold)}
+.ic svg{width:1em;height:1em;stroke-width:2}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="stage">
+<div class="orb" style="width:520px;height:520px;background:#2563eb;left:-120px;top:300px"></div>
+<div class="orb" style="width:460px;height:460px;background:#f6c343;right:-160px;top:1100px;opacity:.22;animation-duration:22s"></div>
+<div class="orb" style="width:380px;height:380px;background:#06b6d4;left:300px;bottom:-120px;opacity:.3"></div>
+
+<!-- ================= ATTRACT ================= -->
+<style>
+#attract{display:flex;flex-direction:column;align-items:center;padding:70px 60px 60px}
+.bgph{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(50px) saturate(1.2);opacity:.22;transform:scale(1.2);transition:background-image 1.2s}
+.logos{position:relative;display:flex;align-items:center;justify-content:center;gap:22px;perspective:900px;z-index:2}
+.coin{width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 22px 40px -14px rgba(11,31,75,.55),0 0 0 5px #ecd58c,inset 0 -8px 16px rgba(0,0,0,.06);animation:bob 5s ease-in-out infinite;overflow:hidden}
+.coin img{width:82%;height:82%;object-fit:contain}
+.coin.big{width:200px;height:200px;box-shadow:0 26px 50px -14px rgba(11,31,75,.6),0 0 0 8px #d4a017,0 0 0 14px #fff,0 0 0 16px #ecd58c,0 0 60px rgba(212,160,23,.45)}
+.coin:nth-child(1){transform:rotateY(28deg);animation-delay:-1s}.coin:nth-child(2){transform:rotateY(16deg);animation-delay:-2s}.coin:nth-child(4){transform:rotateY(-16deg);animation-delay:-3s}.coin:nth-child(5){transform:rotateY(-28deg);animation-delay:-4s}
+@keyframes bob{50%{translate:0 -14px}}
+.kick{position:relative;z-index:2;margin-top:46px;font:500 30px "Prompt";letter-spacing:.02em;color:var(--gold);display:flex;gap:14px;align-items:center}
+.kick:before,.kick:after{content:"";width:70px;height:2px;background:linear-gradient(90deg,transparent,var(--gold))}.kick:after{transform:scaleX(-1)}
+.ttl{position:relative;z-index:2;text-align:center;margin-top:16px}
+.ttl h1{font-size:70px;font-weight:800;background:linear-gradient(180deg,#1e3a8a,#0b1f4b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ttl .ep{display:inline-flex;align-items:center;gap:18px;margin-top:22px;padding:14px 34px;border-radius:999px;background:linear-gradient(90deg,#0b1f4b,#1e3a8a);color:#f6d56b;font:700 40px "Prompt";box-shadow:0 14px 40px -12px rgba(11,31,75,.8),0 0 0 3px #d4a017}
+.show{position:relative;z-index:2;width:960px;height:720px;margin-top:56px;perspective:2000px}
+.card3d{position:absolute;inset:0;border-radius:40px;overflow:hidden;box-shadow:0 50px 80px -30px rgba(11,31,75,.7),0 0 0 6px #fff,0 0 0 9px #d4a017;transform-origin:50% 50%;transition:transform 1.4s cubic-bezier(.2,.8,.2,1),opacity 1.4s}
+.card3d img{width:100%;height:100%;object-fit:cover;animation:kb 7s ease-out both}
+@keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}
+.card3d.in{transform:rotateY(0) rotateX(4deg);opacity:1}
+.card3d.out{transform:rotateY(70deg) translateX(400px) translateZ(-500px);opacity:0}
+.card3d.wait{transform:rotateY(-70deg) translateX(-400px) translateZ(-500px);opacity:0}
+.cap{position:absolute;left:0;right:0;bottom:0;padding:90px 40px 30px;background:linear-gradient(transparent,rgba(3,8,23,.92));font:500 28px "Prompt"}
+.dots{position:relative;z-index:2;display:flex;gap:12px;margin-top:34px}.dots i{width:14px;height:14px;border-radius:9px;background:rgba(11,31,75,.18);transition:.4s}.dots i.on{width:46px;background:var(--goldg)}
+.chips{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;width:100%;margin-top:44px}
+.chip{padding:24px;text-align:center}.chip b{display:block;font:800 66px "Prompt";background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}.chip span{color:var(--mute);font-size:26px}
+.tap{position:relative;z-index:2;margin-top:auto;display:flex;align-items:center;gap:24px;padding:28px 56px;border-radius:999px;background:var(--goldg);color:#0b1f4b;font:700 40px "Prompt";box-shadow:0 0 0 0 rgba(212,160,23,.6);animation:pulse 2.2s infinite}
+.tap .ic{font-size:52px;animation:tapf 1.1s ease-in-out infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 36px rgba(212,160,23,0)}100%{box-shadow:0 0 0 0 rgba(212,160,23,0)}}
+@keyframes tapf{50%{transform:translateY(8px) scale(.9)}}
+</style>
+<section id="attract" class="scr on" data-go="home">
+  <div class="bgph" id="bgph"></div>
+  <div class="logos" id="logos"></div>
+  <div class="kick">เครือข่ายโรงเรียนสารสาสน์ · ปีการศึกษา 2569</div>
+  <div class="ttl"><h1>การอภิบาลด้วย<br>สัมพันธภาพ 4 ด้าน</h1><div class="ep"><span class="ic" data-i="book-x"></span>EP.2 ไม่ให้ความสำคัญกับการเรียน</div></div>
+  <div class="show" id="show"></div>
+  <div class="dots" id="dots"></div>
+  <div class="chips"><div class="chip glass"><b>5</b><span>โรงเรียน</span></div><div class="chip glass"><b>57</b><span>นักเรียนที่ดูแล</span></div><div class="chip glass"><b>4</b><span>กรณีศึกษา</span></div></div>
+  <button class="tap" id="tapStart"><span class="ic" data-i="pointer"></span>แตะหน้าจอเพื่อเริ่มชม</button>
+</section>
+
+<!-- ================= HOME ================= -->
+<style>
+#home{padding:60px 56px 40px;display:flex;flex-direction:column}
+.hhead{display:flex;align-items:center;gap:16px}
+.mini{display:flex;gap:10px}.mini .coin{width:74px;height:74px;animation:none;transform:none!important;box-shadow:0 0 0 3px #ecd58c,0 8px 18px rgba(11,31,75,.3)}.mini .coin.big{width:92px;height:92px;box-shadow:0 0 0 4px #d4a017,0 8px 20px rgba(11,31,75,.35)}
+.hero{flex:none;margin-top:40px;padding:44px 48px;position:relative;overflow:hidden;background:linear-gradient(120deg,#0b1f4b,#1e3a8a);color:#fff;border:2px solid #d4a017}.hero .gold{color:#f6d56b}.hero p{color:#c7d2fe!important}
+.hero h2{font-size:58px;font-weight:700}.hero p{margin:14px 0 0;color:var(--mute);font-size:30px}
+.hero .badge{display:inline-block;padding:6px 22px;border-radius:999px;background:var(--goldg);color:#0b1f4b;font:600 26px "Prompt";margin-bottom:18px}
+.hero .ring{position:absolute;right:-60px;top:-60px;width:300px;height:300px;border-radius:50%;border:30px solid rgba(246,195,67,.18)}
+.grid{flex:none;display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:36px;perspective:1600px}
+.tile{position:relative;height:270px;padding:36px;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;transform-style:preserve-3d;transition:transform .35s,box-shadow .35s;overflow:hidden;animation:rise .8s both}
+.tile:active{transform:scale(.96) rotateX(6deg)}
+.tile .big3d{position:absolute;right:28px;top:28px;width:120px;height:120px;border-radius:32px;display:grid;place-items:center;font-size:64px;color:#fff;transform:translateZ(60px) rotate(-8deg);box-shadow:0 20px 30px -12px rgba(11,31,75,.55),inset 0 2px 0 rgba(255,255,255,.5),0 0 0 3px #fff,0 0 0 5px #ecd58c}
+.tile h3{font-size:40px;font-weight:600;transform:translateZ(30px)}.tile small{color:var(--mute);font-size:24px;transform:translateZ(20px)}
+.tile .n{position:absolute;left:36px;top:30px;font:800 30px "Prompt";color:rgba(184,134,11,.55)}
+.tile.wide{background:linear-gradient(130deg,#fff8de,#f3d77a);border-color:#d4a017}
+@keyframes rise{from{opacity:0;transform:translateY(60px) rotateX(-20deg)}}
+.foot{margin-top:auto;text-align:center;color:var(--mute);font-size:24px}
+</style>
+<section id="home" class="scr">
+  <div class="hhead"><div class="mini" id="mini"></div><div style="margin-left:auto;text-align:right"><div class="pr" style="font-weight:600;font-size:30px">สารสาสน์ 5 โรงเรียน</div><div style="color:var(--mute);font-size:24px">ปีการศึกษา 2569</div></div></div>
+  <div class="hero glass"><div class="ring"></div><span class="badge">EP.2 ไม่ให้ความสำคัญกับการเรียน</span><h2>เลือกหัวข้อที่สนใจ<br>แล้ว<span class="gold">แตะ</span>เพื่อสำรวจ</h2><p>มองพฤติกรรมเป็น “สัญญาณขอความช่วยเหลือ” ไม่ใช่ “ความขี้เกียจ”</p></div>
+  <div class="grid" id="menu"></div>
+  <div class="foot">กลับหน้าแรกอัตโนมัติเมื่อไม่มีการใช้งาน 2 นาที</div>
+</section>
+
+<!-- ================= CONTENT SHELL ================= -->
+<style>
+.page{display:flex;flex-direction:column}
+.ph{display:flex;align-items:center;gap:26px;padding:56px 56px 26px}
+.ph .bi{width:110px;height:110px;border-radius:30px;display:grid;place-items:center;font-size:60px;color:#fff;flex:none;box-shadow:0 18px 30px -12px rgba(11,31,75,.55),inset 0 2px 0 rgba(255,255,255,.4),0 0 0 3px #fff,0 0 0 5px #ecd58c;transform:rotate(-6deg)}
+.ph h2{font-size:52px;font-weight:700}.ph p{margin:4px 0 0;color:var(--mute);font-size:26px}
+.body{flex:1;overflow-y:auto;padding:10px 56px 40px;scrollbar-width:none}.body::-webkit-scrollbar{display:none}
+.dock{display:flex;gap:20px;padding:24px 56px 48px;background:linear-gradient(rgba(255,255,255,0),#fff 40%)}
+.dock button{flex:1;height:104px;border-radius:30px;display:flex;align-items:center;justify-content:center;gap:14px;font:600 30px "Prompt"}
+.dock .hm{background:var(--glass);border:1px solid var(--line)}
+.dock .nx{background:linear-gradient(90deg,#0b1f4b,#1e40af);color:#fff}
+.dock .qz{background:var(--goldg);color:#0b1f4b}
+.sec{margin-top:34px}.sec>h3{font-size:36px;font-weight:600;margin-bottom:18px;display:flex;gap:14px;align-items:center}.sec>h3 .ic{color:var(--gold)}
+.card{padding:30px 34px}
+.hint{display:inline-flex;gap:10px;align-items:center;color:var(--gold);font-size:24px;margin-bottom:14px}
+.pop{animation:pop .5s cubic-bezier(.2,1.4,.4,1) both}@keyframes pop{from{opacity:0;transform:translateY(30px) scale(.95)}}
+ul.dot{margin:0;padding-left:1.1em}ul.dot li{margin:6px 0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.seg{display:flex;flex-wrap:wrap;gap:14px}.seg button{padding:16px 28px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font:500 28px "Prompt";transition:.25s}.seg button.on{background:linear-gradient(90deg,#0b1f4b,#1e40af);color:#f6d56b;border-color:#d4a017;box-shadow:0 10px 24px -8px rgba(11,31,75,.6)}
+</style>
+<section id="page" class="scr page">
+  <div class="ph"><div class="bi" id="pIcon"></div><div><h2 id="pTitle"></h2><p id="pSub"></p></div></div>
+  <div class="body" id="pBody"></div>
+  <div class="dock"><button class="hm" data-go="home"><span class="ic" data-i="layout-grid"></span>เมนู</button><button class="nx" id="pNext"><span id="pNextT">ถัดไป</span><span class="ic" data-i="arrow-right"></span></button><button class="qz" data-open="quiz"><span class="ic" data-i="trophy"></span>ทดสอบ</button></div>
+</section>
+
+<!-- page-specific styles -->
+<style>
+/* overview */
+.concept{display:grid;gap:18px}.concept div{display:flex;gap:20px;align-items:center;padding:24px 30px}.concept .ic{font-size:52px;color:var(--gold);flex:none}
+.causes{display:grid;grid-template-columns:1fr 1fr;gap:22px}.cause{padding:28px;perspective:800px;height:230px}
+.flip{position:relative;width:100%;height:100%;transform-style:preserve-3d;transition:transform .7s}.cause.f .flip{transform:rotateY(180deg)}
+.fa,.fb{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px}
+.fb{transform:rotateY(180deg);font-size:26px;color:var(--ink)}.fa .ic{font-size:64px}.fa b{font:600 32px "Prompt"}
+.formula{display:flex;flex-direction:column;gap:0}
+.fstep{display:flex;gap:24px;align-items:center;padding:20px 0}.fstep .k{width:96px;height:96px;flex:none;border-radius:50%;display:grid;place-items:center;font:800 40px "Prompt";color:#fff;box-shadow:0 14px 26px -10px rgba(11,31,75,.5),inset 0 2px 0 rgba(255,255,255,.4)}
+.fstep b{font:600 32px "Prompt";display:block}.fstep span{color:var(--mute);font-size:26px}
+.vline{width:4px;height:26px;margin-left:46px;background:linear-gradient(var(--gold),transparent)}
+/* counts */
+.bars{height:640px;display:flex;align-items:flex-end;justify-content:space-around;padding:40px 10px 0;perspective:1400px;perspective-origin:50% 20%}
+.bcol{display:flex;flex-direction:column;align-items:center;gap:14px;width:150px}
+.prism{position:relative;width:96px;transform-style:preserve-3d;transform:rotateX(-12deg) rotateY(-24deg);height:0;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.seg3{position:absolute;left:0;width:96px;transform-style:preserve-3d}
+.seg3 i{position:absolute;display:block}
+.seg3 .fr{inset:0;transform:translateZ(48px)}.seg3 .sd{top:0;bottom:0;width:96px;left:0;transform:rotateY(90deg) translateZ(48px);filter:brightness(.7)}.seg3 .tp{left:0;width:96px;height:96px;top:0;transform:rotateX(90deg) translateZ(48px);filter:brightness(1.25)}
+.bnum{font:800 54px "Prompt"}.blab{text-align:center;font-size:23px;color:var(--mute);line-height:1.25;height:64px}
+.bcol.sel .blab{color:var(--gold)}
+.legend{display:flex;gap:30px;justify-content:center;margin-top:20px;font-size:26px}.legend i{display:inline-block;width:26px;height:26px;border-radius:8px;margin-right:10px;vertical-align:-4px}
+.donut{display:flex;gap:40px;align-items:center}
+.ek{display:grid;gap:14px}.ekr{display:grid;grid-template-columns:1fr 90px;gap:14px;align-items:center}.ekr .bar{height:22px;border-radius:12px;background:rgba(11,31,75,.07);overflow:hidden;margin-top:6px}.ekr .bar i{display:block;height:100%;border-radius:12px;background:linear-gradient(90deg,#1e3a8a,#3b82f6);width:0;transition:width 1.2s}
+.ekr b{font:700 40px "Prompt";color:var(--gold);text-align:right}
+/* plan */
+.orbit{position:relative;height:820px}
+.orbit .ctr{position:absolute;left:50%;top:50%;width:230px;height:230px;margin:-115px;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 35% 30%,#fff7d6,#e3b52a 45%,#9a6b06);color:#2a1d00;font:700 32px "Prompt";box-shadow:0 0 60px rgba(212,160,23,.5),0 30px 50px -16px rgba(11,31,75,.6)}
+.orbit .ringo{position:absolute;left:50%;top:50%;width:620px;height:620px;margin:-310px;border-radius:50%;border:3px dashed rgba(184,134,11,.4);animation:spin 60s linear infinite}
+@keyframes spin{to{rotate:360deg}}
+.node{position:absolute;width:200px;height:200px;margin:-100px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font:600 28px "Prompt";color:#fff;box-shadow:0 20px 30px -12px rgba(11,31,75,.6),inset 0 3px 0 rgba(255,255,255,.35);transition:transform .3s}
+.node .ic{font-size:60px}.node.on{transform:scale(1.15);box-shadow:0 0 0 6px #fff,0 0 0 10px #d4a017,0 20px 40px -10px rgba(11,31,75,.6)}
+.rolebox{min-height:150px;font-size:30px}
+.net{display:grid;gap:16px}.net div{display:flex;gap:20px;align-items:center;padding:22px 28px}.net .ic{font-size:44px;color:var(--sky);flex:none}.net b{font:600 28px "Prompt";display:block}.net span{color:var(--mute);font-size:24px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tri button{padding:26px 16px;border-radius:28px;text-align:center;font:600 30px "Prompt";border:3px solid transparent;transition:.3s}.tri button.on{border-color:#fff;transform:translateY(-8px)}
+.tl{display:flex;gap:12px;overflow-x:auto;padding:10px 0 20px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.tl button{flex:none;width:128px;height:150px;border-radius:26px;background:var(--glass);border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;scroll-snap-align:start;transition:.3s}
+.tl button b{font:700 34px "Prompt"}.tl button span{font-size:22px;color:var(--mute)}.tl button.on{background:linear-gradient(160deg,#0b1f4b,#1e40af);color:#f6d56b;transform:translateY(-8px);border-color:#d4a017}.tl button.on span{color:#c7d2fe}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:22px}.kpi{padding:26px;display:flex;gap:22px;align-items:center}
+.kpi svg{width:150px;height:150px;flex:none;transform:rotate(-90deg)}.kpi circle{fill:none;stroke-width:14}.kpi .tr{stroke:rgba(11,31,75,.08)}.kpi .vl{stroke:url(#kg);stroke-linecap:round;transition:stroke-dashoffset 1.6s}
+.kpi b{font:800 46px "Prompt";color:var(--gold);display:block}.kpi span{font-size:23px;color:var(--mute)}
+/* process */
+.steps{display:grid;gap:18px}
+.step{display:block;width:100%;text-align:left;padding:0;overflow:hidden}
+.step .top{display:flex;gap:24px;align-items:center;padding:26px 30px}.step .num{width:84px;height:84px;flex:none;border-radius:24px;display:grid;place-items:center;font:800 40px "Prompt";color:#fff;box-shadow:inset 0 2px 0 rgba(255,255,255,.35),0 10px 20px -8px rgba(11,31,75,.5)}
+.step h4{font-size:34px;font-weight:600}.step .who{color:var(--mute);font-size:23px}
+.step .chev{margin-left:auto;font-size:40px;transition:.3s;color:var(--gold)}.step.open .chev{rotate:180deg}
+.step .det{max-height:0;transition:max-height .5s;padding:0 34px}.step.open .det{max-height:420px;padding-bottom:26px}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:20px}.tool{padding:26px;height:300px;perspective:900px}.tool .fa .ic{font-size:60px;color:var(--gold)}.tool .fa b{font-size:28px}.tool.f .flip{transform:rotateY(180deg)}.tool .fb{font-size:24px;padding:6px}
+/* behaviour */
+.bh{display:grid;gap:22px}.bh .card h4{font-size:30px;margin-bottom:8px;display:flex;gap:12px;align-items:center}
+.dd{display:grid;grid-template-columns:1fr 1fr;gap:22px}.dd>div{padding:28px}.dd h4{font-size:34px;margin-bottom:12px}.dd li{font-size:25px}
+.roles4{display:grid;grid-template-columns:1fr 1fr;gap:18px}.roles4 div{padding:24px}.roles4 b{font:600 28px "Prompt";color:var(--gold);display:block;margin-bottom:6px}.roles4 span{font-size:24px}
+/* cases */
+.ctabs{display:flex;gap:14px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}.ctabs button{flex:1;height:130px;border-radius:32px;background:var(--glass);border:1px solid var(--line);font:800 40px "Prompt";display:flex;flex-direction:column;align-items:center;justify-content:center;transition:.3s}.ctabs button span{font:400 20px "Prompt";color:var(--mute)}
+.ctabs button.on{background:linear-gradient(160deg,#0b1f4b,#1e40af);color:#f6d56b;transform:translateY(-6px) rotate(-3deg);border-color:#d4a017}
+.gal{position:relative;height:600px;margin-top:26px;perspective:1800px}
+.gal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:34px;box-shadow:0 40px 60px -24px rgba(11,31,75,.6),0 0 0 5px #fff,0 0 0 8px #d4a017;transition:transform 1s,opacity 1s;opacity:0;transform:rotateY(-40deg) translateZ(-300px)}
+.gal img.on{opacity:1;transform:rotateX(3deg)}
+.gal .gc{position:absolute;left:24px;bottom:24px;right:24px;padding:16px 24px;border-radius:20px;color:#fff;background:rgba(11,31,75,.78);font-size:24px;backdrop-filter:blur(8px)}
+.gal .gn{position:absolute;top:24px;right:24px;display:flex;gap:10px}.gal .gn button{width:72px;height:72px;border-radius:50%;color:#fff;background:rgba(11,31,75,.75);font-size:36px;display:grid;place-items:center}
+.noimg{height:340px;display:grid;place-items:center;text-align:center;margin-top:26px}
+.prob{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:24px}.prob div{padding:24px}.prob b{font:600 26px "Prompt";color:var(--red);display:block}
+.rtabs{margin-top:26px}
+.rpanel{margin-top:18px;min-height:170px;font-size:30px}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}.res div{padding:26px}.res b{font:600 26px "Prompt";display:block;margin-bottom:6px}
+.kid{display:grid;gap:12px;margin-top:20px}.kid button{display:flex;gap:18px;align-items:center;padding:22px 26px;border-radius:26px;background:var(--glass);border:1px solid var(--line);text-align:left;font-size:26px}.kid button.on{border-color:var(--gold);background:rgba(246,195,67,.12)}.kid button b{font:700 30px "Prompt";color:var(--gold);flex:none;width:150px}
+/* observe */
+.obs{display:grid;gap:14px}.oi{padding:20px 24px;display:grid;grid-template-columns:54px 1fr;gap:6px 16px;align-items:center}
+.oi .q{font:700 32px "Prompt";color:var(--gold);grid-row:span 2}.oi p{margin:0;font-size:26px}
+.sc{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}.sc button{height:64px;border-radius:18px;background:rgba(11,31,75,.06);font:700 30px "Prompt";transition:.2s}.sc button.on{background:var(--c);color:#111;transform:scale(1.05)}
+.gauge{position:sticky;top:0;z-index:3;padding:24px 30px;display:flex;align-items:center;gap:26px;background:linear-gradient(150deg,#fff,#f6f8fe)}
+.gauge svg{width:230px;flex:none}.gauge b{font:800 64px "Prompt"}.gauge .lv{font:700 36px "Prompt"}.gauge .ad{font-size:24px;color:var(--mute)}
+.reset{margin-left:auto;padding:16px 22px;border-radius:20px;background:var(--glass);border:1px solid var(--line);font-size:24px;display:flex;gap:8px;align-items:center}
+.lvls{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:18px}.lvls div{padding:14px;border-radius:18px;text-align:center;font-size:22px;color:#111}.lvls b{display:block;font:700 26px "Prompt"}
+/* quiz */
+.qwrap{padding:0 6px}
+.qbar{height:18px;border-radius:10px;background:rgba(11,31,75,.08);overflow:hidden}.qbar i{display:block;height:100%;background:var(--goldg);transition:width .6s}
+.qmeta{display:flex;justify-content:space-between;margin:16px 0 10px;color:var(--mute);font-size:26px}
+.qcard{padding:44px 40px}.qcard h3{font-size:40px;font-weight:600;line-height:1.35}
+.opts{display:grid;gap:18px;margin-top:34px}.opts button{display:flex;gap:22px;align-items:center;padding:26px 30px;border-radius:28px;background:#fff;border:2px solid rgba(11,31,75,.12);text-align:left;font-size:30px;transition:.25s}
+.opts button i{width:64px;height:64px;flex:none;border-radius:50%;display:grid;place-items:center;font:700 30px "Prompt";font-style:normal;background:#eef2fb;color:var(--ink)}
+.opts button.ok{background:rgba(52,211,153,.2);border-color:var(--green)}.opts button.ok i{background:var(--green);color:#03281b}
+.opts button.no{background:rgba(255,107,107,.18);border-color:var(--red)}.opts button.no i{background:var(--red);color:#fff}
+.fb2{margin-top:26px;padding:26px 30px;border-radius:26px;font-size:28px}
+.qnext{margin-top:26px;width:100%;height:110px;border-radius:30px;color:#fff;background:linear-gradient(90deg,#0b1f4b,#1e40af);font:600 34px "Prompt"}
+.result{text-align:center;padding:50px 40px}.trophy{font-size:200px;color:var(--gold);filter:drop-shadow(0 10px 30px rgba(212,160,23,.5));animation:bob 3s ease-in-out infinite}
+.stars{font-size:90px;color:var(--gold);letter-spacing:10px;margin:10px 0}
+.result h3{font-size:60px}.result .sc2{font:800 140px "Prompt";background:linear-gradient(180deg,#1e3a8a,#b8860b);-webkit-background-clip:text;background-clip:text;color:transparent}
+.confetti{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:9}.confetti i{position:absolute;top:-40px;width:18px;height:30px;border-radius:4px;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(2100px) rotate(720deg)}}
+</style>
+<div class="confetti" id="conf"></div>
+<svg width="0" height="0" style="position:absolute"><defs><linearGradient id="kg"><stop offset="0" stop-color="#f6c343"/><stop offset="1" stop-color="#ff8a00"/></linearGradient></defs></svg>
+</div>
+
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), st=$('#stage');
+const fit=()=>st.style.setProperty('--s',Math.min(innerWidth/1080,innerHeight/1920));addEventListener('resize',fit);fit();
+const icons=()=>{try{document.querySelectorAll('[data-i]').forEach(e=>{if(!e.dataset.done){e.innerHTML='<i data-lucide="'+e.dataset.i+'"></i>';e.dataset.done=1}});lucide.createIcons({attrs:{'stroke-width':2}})}catch(e){}};
+const I=n=>`<span class="ic" data-i="${n}"></span>`;
+
+/* ---------- data ---------- */
+const LOGOS=['lg-pathum','lg-rangsit','lg-center','lg-flag','lg-lily'];
+const SHOW=['ph10','ph1','ph11','ph3','ph12','ph4','ph13','ph7','ph14','ph2','ph5','ph8','ph6','ph9'];
+const PH=[['ph1','ครูกลุ่มงานอภิบาลฯ พูดคุยกับนักเรียนเป็นรายบุคคล'],['ph2','สร้างความไว้วางใจก่อนแก้ปัญหา'],['ph3','ประชุมร่วมนักเรียน ผู้ปกครอง และคณะครู'],['ph4','ครูพูดคุยกับนักเรียนและผู้ปกครอง'],['ph5','จัดทำข้อตกลงร่วม 3 ฝ่าย'],['ph6','ใช้มิตรภาพเป็นแรงหนุน'],['ph7','ผู้ปกครองร่วมแสดงความคิดเห็น'],['ph8','วางแผนแก้ไขผลการเรียนร่วมกัน'],['ph9','ติดตามความก้าวหน้าใกล้ชิด']];
+const C={a:'#d4a017',b:'#1e3a8a',c:'#2563eb',d:'#0b1f4b',e:'#b8860b',f:'#1d4ed8',g:'#c9a227',h:'#0ea5e9'};
+const grad=c=>`linear-gradient(145deg,${c},${c}99)`;
+const MENU=[
+ ['over','ภาพรวม','แนวคิด สาเหตุ สูตรที่ได้ผล','sparkles',C.a],
+ ['count','จำนวนนักเรียน','5 โรงเรียน 57 คน','bar-chart-3',C.b],
+ ['plan','แผนงานสัมพันธภาพ','4 ด้าน · คัดกรอง · ปฏิทิน','network',C.c],
+ ['proc','กระบวนการ 6 ขั้น','ขั้นตอน + เครื่องมือ','route',C.e],
+ ['beh','ปรับเปลี่ยนพฤติกรรม','เจอแบบนี้ ทำอย่างไร','heart-handshake',C.f],
+ ['case','กรณีศึกษา','4 กรณี พร้อมภาพจริง','camera',C.d],
+ ['obs','แบบสังเกต EP.2','ลองให้คะแนนได้ทันที','clipboard-check',C.g],
+ ['quiz','ทดสอบความเข้าใจ','10 ข้อ ลุ้นถ้วยรางวัล','trophy',C.a,1]];
+const SCHOOLS=[['รังสิต',10,7],['สายไหม',7,6],['พัชรมณฑล',0,3],['ปทุมธานี',3,0],['เอกตรา',15,6]];
+const EK=[['ขาดแรงจูงใจ / ไม่เห็นความสำคัญของการเรียน / หมดไฟ',30],['ติดเกม / ใช้เวลาไม่เหมาะสม',6],['ความต้องการพิเศษด้านการเรียนรู้ (LD / ADHD / เรียนรู้ช้า)',6],['สุขภาพจิตและอารมณ์',5],['อิทธิพลเพื่อน / ความสัมพันธ์',3],['ไม่เข้าใจภาษาไทย (นักเรียนต่างชาติ)',3],['ทักษะสังคมและการสื่อสาร',3],['เรียนไม่ทัน / ขาดความมั่นใจ',1]];
+const ROLES=[['user','นักเรียน','ร่วมตั้งเป้าหมาย ทำตามข้อตกลง บอกครูเมื่อมีปัญหา','#2563eb',-90],['home','ผู้ปกครอง','ดูแลเวลานอน มือถือ และเกม ชมความพยายาม คุยกับครูสม่ำเสมอ','#c9a227',0],['graduation-cap','ทีมครู','คัดกรอง คุยรายบุคคล ติดตามการเข้าเรียนและงาน สอนซ่อมเสริม','#1e3a8a',90],['building-2','ผู้บริหาร','วางระบบ Early Warning จัดเวลาให้ครูคุย 1:1 ลดงานซ้ำซ้อน ประสานหน่วยงานภายนอก','#0b1f4b',180]];
+const NET=[['brain','นักจิตวิทยาโรงเรียน','ประเมินพฤติกรรม ติดตามสุขภาพใจรายสัปดาห์'],['users','ทีมนักจิตวิทยา เขต 2','ค่าย/กิจกรรมค้นหาตัวตน ประเมินภาวะหมดไฟ'],['hospital','รพ. CGH / รพ.บางปะกอก / แพทย์','สัญญาณซึมเศร้า สุขภาพจิต ครอบครัวซับซ้อน'],['compass','กลุ่มงานอภิบาลฯ / ครูแนะแนว','แรงเสริมครูที่ปรึกษา ค้นหาเป้าหมายอาชีพ']];
+const GROUPS=[['ปกติ','#34d399','มาเรียนสม่ำเสมอ ส่งงานครบ ไม่มี 0/ร','ส่งเสริมตามปกติ ชมพฤติกรรมดี'],['เสี่ยง','#fbbf24','ขาด/ไม่เข้าห้องบางครั้ง ค้างงานบางวิชา','ครูที่ปรึกษาคุย แจ้งผู้ปกครองร่วมติดตาม'],['ต้องช่วยเหลือ','#f87171','ขาดบ่อย ค้างงานหลายวิชา มี 0/ร','ประชุมผู้ปกครอง ทำข้อตกลง ติดตามรายสัปดาห์']];
+const CAL=[['ก.ค.','69','ชี้แจงครู เตรียมเครื่องมือ คัดกรองนักเรียน 3 กลุ่ม ทำทะเบียนกลุ่มเป้าหมาย','ผู้บริหาร / ครูที่ปรึกษา'],['ส.ค.','69','คุยรายบุคคล หาสาเหตุ ประชุมผู้ปกครอง ทำข้อตกลงร่วม','ครูที่ปรึกษา / ทีมอภิบาล'],['ก.ย.','69','ทำตามข้อตกลง ติดตามรายสัปดาห์ สอนซ่อมเสริม ส่งต่อรายที่เสี่ยงสูง','ครูที่ปรึกษา / ครูประจำวิชา / ผู้ปกครอง'],['ต.ค.','69','สรุปผลภาคเรียนที่ 1 แก้ 0/ร ประชุม PLC ครั้งที่ 1 ปรับกลุ่มนักเรียน','ทีมอภิบาล / ครูประจำวิชา'],['พ.ย.','69','คัดกรองซ้ำต้นภาคเรียนที่ 2 ทบทวนข้อตกลง รับนักเรียนรายใหม่','ครูที่ปรึกษา / ทีมอภิบาล'],['ธ.ค.','69','กิจกรรมค้นหาตัวตน แนะแนวอาชีพ ร่วมกับเครือข่าย','ครูแนะแนว / ทีมนักจิตวิทยา เขต 2'],['ม.ค.','70','ประเมินซ้ำด้วยแบบสังเกต EP.2 เทียบกับครั้งแรก','ครูที่ปรึกษา'],['ก.พ.','70','ประเมินผลตามตัวชี้วัด PLC สรุปบทเรียน รายงานประจำปี','ผู้บริหาร / ทีมอภิบาล']];
+const KPI=[['เข้าชั้นเรียนดีขึ้น',75,'เป้า 70%'],['แก้ 0 และ ร สำเร็จ',88.89,'เป้า 80%'],['ผู้ปกครองเข้าร่วม',100,'เป้า 90%']];
+const STEPS=[['สังเกต','eye','ครูที่ปรึกษา + ครูประจำวิชา · ทุกสัปดาห์',['ดูการมาเรียน งาน ผลการเรียน (Early Warning)','ใช้แบบสังเกต EP.2']],['คุยหาสาเหตุ','message-circle','ครูที่ปรึกษา · สัปดาห์แรก',['คุยตัวต่อตัว เริ่มจากเรื่องที่เด็กสนใจ','ฟังโดยไม่ตัดสิน อย่าด่วนสรุปว่าขี้เกียจ']],['ติดต่อผู้ปกครอง','phone','ครูที่ปรึกษา',['แจ้งเรื่องดีก่อน แล้วจึงแจ้งข้อกังวล','มาไม่ได้ ใช้ออนไลน์ โทรศัพท์ หรือเยี่ยมบ้าน']],['ประชุมและทำข้อตกลง','handshake','นักเรียน + ผู้ปกครอง + ครู',['เริ่มจากจุดเด่นของเด็ก ชวนมองอนาคต','ทุกฝ่ายตกลง 1 ข้อที่วัดผลได้']],['ช่วยเหลือ','life-buoy','ครูประจำวิชา + ครูที่ปรึกษา',['แผนรายบุคคล แบ่งงานค้างเป็นชิ้นเล็ก','สอนซ่อมเสริม แก้ 0/ร ส่งต่อนักจิตฯ ถ้าเสี่ยงสูง']],['ติดตามและชม','trending-up','7 วัน → 30 วัน → สิ้นภาคเรียน',['ชมทันทีเมื่อดีขึ้น ไม่ดีขึ้นให้ปรับข้อตกลง','ทีมอภิบาลประชุมทุก 2 สัปดาห์']]];
+const SC=['#0b1f4b','#1e3a8a','#2563eb','#0ea5e9','#c9a227','#b8860b'];
+const TOOLS=[['mail-heart','ข้อความถึงผู้ปกครอง “1+1”','สัปดาห์ละ 1–2 ครั้ง : 1 พัฒนาการที่เห็น + 1 เรื่องที่บ้านช่วยได้'],['target','Weekly Micro-Goal','เป้าเล็ก 1 สัปดาห์ เช่น มาเรียนต่อเนื่องเพิ่มทีละ 1–2 วัน หรือส่งงานหลัก 1 ชิ้น'],['battery-medium','Check-in พลังใจ 1 นาที','ให้นักเรียนชี้ระดับพลังใจ 1–5 ทุกเช้า แยก “เหนื่อยกาย/เหนื่อยใจ”'],['armchair','Safe Corner','มุมพัก 5–10 นาทีเมื่อรู้สึกท่วมท้นจนเรียนไม่ไหว'],['list-checks','รายการงานค้าง','เขียนงานค้างทั้งหมด เรียงลำดับ แล้วแบ่งเป็นเป้าหมายรายวัน'],['users-round','บันทึกคู่หูเพื่อน','ให้เพื่อนสนิทเตือนกันเข้าเรียน/ส่งงาน และบันทึกร่วมกันทุกวัน']];
+const BEH=[['มาแต่ไม่เข้าห้อง','door-open','เรียนไม่ทันบางวิชา ตามเพื่อน หลบเรื่องงานค้าง','คุยส่วนตัว ไม่ตำหนิต่อหน้าเพื่อน · ต้อนรับเมื่อกลับเข้าห้อง มอบหน้าที่เล็ก ๆ','รับข้อมูลจากครู คุยด้วยความเข้าใจ'],['ขาดเรียนบ่อย','calendar-x','นอนดึก ปัญหาบ้าน ไม่เห็นค่าการเรียน','โทรหาตั้งแต่วันแรกที่ขาด · ทักทายด้วยความยินดีเมื่อกลับมา · เยี่ยมบ้านถ้าขาดต่อเนื่อง','คุมเวลานอนและมือถือ แจ้งครูทุกครั้งที่หยุด'],['ไม่ส่งงาน','file-x','ไม่เข้าใจเนื้อหา งานค้างมากจนท้อ','ทำรายการงานค้าง แบ่งเป้าหมายรายวัน · จัดเวลาทำงานที่โรงเรียน ชมทุกครั้งที่ส่ง','จัดมุมทำงานที่บ้าน ถามความคืบหน้า'],['ไม่สนใจ / หลับ','moon','เล่นเกมดึก ขาดเป้าหมาย ไม่เห็นว่าเรียนแล้วได้อะไร','เชื่อมบทเรียนกับสิ่งที่เด็กสนใจ · ส่งครูแนะแนวสำรวจอาชีพ','คุยเรื่องความฝัน ตกลงเวลามือถือด้วยเหตุผล'],['ผลการเรียน 0 / ร','alert-triangle','งานค้าง ไม่รู้ขั้นตอน ไม่กล้าคุยกับครู','พาไปพบครูประจำวิชาครั้งแรก · ทำแผนแก้รายวิชา ติดตามรายสัปดาห์','ให้กำลังใจ ไม่เปรียบเทียบกับคนอื่น']];
+const DO=['ฟังก่อนสอน','ชมพฤติกรรมที่เจาะจง เช่น “วันนี้มาตรงเวลา”','ตั้งเป้าเล็กที่ทำสำเร็จได้','แจ้งข่าวดีถึงผู้ปกครองด้วย','ใช้จุดแข็งเดิมของเด็ก','ใช้มิตรภาพให้เพื่อนเตือนกัน'];
+const DONT=['ตำหนิหรือประจานต่อหน้าเพื่อน','ด่วนสรุปว่าเด็กขี้เกียจ','เปรียบเทียบกับพี่น้องหรือเพื่อน','สั่งห้ามเล่นเกมทันทีโดยไม่คุยเหตุผล','แยกเพื่อนสนิทออกจากกันโดยไม่อธิบาย','ใช้ Early Warning เพื่อจับผิด'];
+const RL=[['นักเรียน','user'],['ผู้ปกครอง','home'],['ครู','graduation-cap'],['ผู้บริหาร','building-2'],['เครือข่าย','network']];
+const CASES=[
+ {k:'A',t:'เล่นเกมจนดึก หลับในห้อง ผลการเรียน 0',ph:[0,1],p:'หลับเกือบทุกคาบเช้า ค้างงานหลายวิชา มีผล 0',c:'เป็นหัวหน้าทีมเกมออนไลน์ เล่นกับเพื่อนจนดึกทุกคืน',r:['ทำรายการงานค้าง ส่งตามเป้ารายวัน หยุดเล่นเกมก่อน 23.00 น. ในวันเรียน','นำอุปกรณ์ออกจากห้องนอนหลัง 23.00 น. รับทราบความก้าวหน้าทางโทรศัพท์','ให้เด็กเล่าบทบาทหัวหน้าทีม แล้วชี้ว่าทักษะวางแผนใช้จัดการงานค้างได้ ประสานครูประจำวิชาแก้ 0','กลุ่มงานอภิบาลฯ ร่วมพูดคุยรายบุคคล กำกับการแก้ 0 ตามระเบียบวัดผล','–'],o:'ทยอยส่งงาน หลับในห้องน้อยลง เข้าสอนซ่อมเสริม',l:'อย่าเริ่มที่ “ห้าม” ให้เริ่มที่ “สิ่งที่เด็กเก่ง”'},
+ {k:'B',t:'ขาดเรียนบ่อย ไม่รู้ว่าเรียนไปทำไม',ph:[2],p:'เวลาเรียนใกล้ต่ำกว่าเกณฑ์ บอกว่าการเรียนไม่มีประโยชน์',c:'ไม่มีเป้าหมายในอนาคต',r:['คิดถึงตัวเองในอนาคต สำรวจอาชีพที่สนใจ ตั้งเป้าหมายการศึกษาต่อ','เล่าประสบการณ์ชีวิตที่ขาดโอกาสทางการศึกษา ถามเรื่องเรียนทุกวัน','เชิญประชุมโดยไม่เน้นจำนวนวันขาด ชวนมองอนาคต แจ้งผู้ปกครองทันทีเมื่อขาด','กลุ่มงานอภิบาลฯ ร่วมประชุม สนับสนุนกิจกรรมแนะแนวอาชีพ','ครูแนะแนวช่วยสำรวจอาชีพ เชื่อมวิชาที่ขาดบ่อยกับอาชีพนั้น'],o:'มีเป้าหมายการศึกษาต่อ ขาดเรียนลดลง เวลาเรียนเข้าเกณฑ์',l:'ให้ครอบครัวเป็นคนเล่า มีพลังกว่าครูสอน'},
+ {k:'C',t:'เพื่อนสนิทชวนกันโดดเรียน',ph:[3,4,5],p:'มาโรงเรียนแต่ไม่เข้าห้องบางคาบพร้อมกัน ค้างงานวิชาเดียวกัน',c:'ทำทุกอย่างด้วยกัน คนหนึ่งไม่เข้า อีกคนก็ไม่เข้า',r:['เตือนกันเรื่องเข้าเรียนและส่งงาน บันทึกร่วมกันทุกวัน','ตรวจบันทึกทุกสุดสัปดาห์ ติดต่อครูที่ปรึกษาสม่ำเสมอ','ยืนยันว่าจะไม่แยกทั้งสองคน ตั้งเป้าหมายร่วม ครูประจำวิชาติดตามรายคาบ','กลุ่มงานอภิบาลฯ ร่วมพูดคุยและทำข้อตกลงร่วม','–'],o:'เปลี่ยนจากชวนกันโดด เป็นเตือนกันเข้าเรียน งานค้างลดลง',l:'ใช้มิตรภาพเป็นแรงหนุน แทนการแยกเพื่อน'},
+ {k:'D',t:'ไม่มั่นใจ ปล่อยผล ร ค้าง',ph:[6,7,8],p:'มีผล ร หลายวิชา ไม่ติดต่อครู บอกว่า “ทำไปก็ไม่ผ่าน”',c:'เคยผิดหวังและถูกเปรียบเทียบบ่อย จึงกลัวล้มเหลว',r:['ทำงานตามแผนแก้ ร ทีละส่วนย่อยรายวัน ขอความช่วยเหลือจากครู','เล่าสิ่งที่ภูมิใจในตัวลูก ชมความพยายามแทนการเปรียบเทียบ','พาไปพบครูประจำวิชาด้วยตนเอง ทำแผนแก้ ร แบ่งงานเป็นชิ้นเล็ก','กำกับให้มีการสอนซ่อมเสริมและแก้ ร ตามระเบียบวัดผล','–'],o:'ส่งงานต่อเนื่อง กล้าขอความช่วยเหลือ แก้ ร ได้',l:'เด็กที่ดูไม่สนใจ บางคนคือเด็กที่กลัวล้มเหลว'}];
+const OBS=['ไม่สนใจหรือไม่เข้าร่วมกิจกรรมการเรียนรู้','ไม่ส่งงานหรือส่งงานไม่ครบอย่างต่อเนื่อง','ขาดเรียนหรือมาสายเป็นประจำ','หลับหรือไม่จดจ่อในเวลาเรียน','ใช้โทรศัพท์หรือทำกิจกรรมอื่นแทนการเรียน','ไม่เตรียมอุปกรณ์หรือหนังสือสำหรับการเรียน','ไม่พยายามทำงานเมื่อพบว่างานยาก','ไม่สนใจผลการเรียนหรือการประเมินของตนเอง','ไม่สามารถบอกเป้าหมายด้านการเรียนของตนเองได้','ผลการเรียนหรือความรับผิดชอบลดลงอย่างต่อเนื่อง'];
+const LV=[[0,7,'ปกติ','#34d399','ส่งเสริมและติดตาม'],[8,15,'เฝ้าระวัง','#fbbf24','เฝ้าระวัง พูดคุย'],[16,22,'ช่วยเหลือ','#fb923c','วางแผนช่วยเหลือ'],[23,30,'ส่งต่อ','#f87171','ประเมินเชิงลึก / ส่งต่อ']];
+const QZ=[
+ ['เมื่อนักเรียนขาดเรียน ไม่ส่งงาน หลับในห้อง แนวคิด EP.2 ให้มองพฤติกรรมนี้ว่าอย่างไร',['ความขี้เกียจที่ต้องลงโทษ','สัญญาณขอความช่วยเหลือ','ปัญหาของผู้ปกครองเท่านั้น','เรื่องปกติที่ไม่ต้องทำอะไร'],1,'ทุกพฤติกรรมมีสาเหตุ ต้องหาให้เจอก่อนจึงช่วยได้ตรงจุด'],
+ ['สัมพันธภาพ 4 ด้าน ประกอบด้วยใครบ้าง',['นักเรียน เพื่อน ครู แพทย์','ครู ผู้บริหาร ตำรวจ ชุมชน','นักเรียน ผู้ปกครอง ทีมครู ทีมผู้บริหาร','ผู้ปกครอง ครูแนะแนว นักจิตวิทยา แพทย์'],2,'4 ด้านคือ นักเรียน ผู้ปกครอง ทีมครู ทีมผู้บริหาร และเสริมด้วยเครือข่ายพิเศษ'],
+ ['นักเรียน “กลุ่มต้องช่วยเหลือ” มีลักษณะแบบใด',['มาเรียนสม่ำเสมอ ส่งงานครบ','ขาดเรียนบางครั้ง ค้างงานบางวิชา','ขาดบ่อย ค้างงานหลายวิชา มีผล 0/ร','เรียนเก่ง แต่ไม่ชอบกิจกรรม'],2,'กลุ่มนี้ต้องประชุมผู้ปกครอง ทำข้อตกลง และติดตามรายสัปดาห์'],
+ ['ในการประชุมทำข้อตกลงร่วม ทุกฝ่ายควรตกลงกันอย่างไร',['ให้นักเรียนรับผิดชอบฝ่ายเดียว','ทุกฝ่ายตกลงอย่างน้อย 1 ข้อที่วัดผลได้','ครูเป็นผู้กำหนดทั้งหมด','ไม่ต้องมีข้อตกลง'],1,'เมื่อผู้ใหญ่ร่วมรับผิดชอบด้วย เด็กจะรู้สึกได้รับการสนับสนุน ไม่ใช่ถูกลงโทษ'],
+ ['ระยะการติดตามผลที่แนะนำคือข้อใด',['ปีละครั้ง','เฉพาะตอนสอบ','7 วัน → 30 วัน → สิ้นภาคเรียน','เมื่อผู้ปกครองร้องขอ'],2,'ติดตามเป็นระยะช่วยป้องกันการกลับไปทำพฤติกรรมเดิม'],
+ ['กรณี A ที่เล่นเกมจนดึก ครูเริ่มต้นแก้ปัญหาอย่างไร',['ยึดโทรศัพท์ทันที','ให้เล่าบทบาทหัวหน้าทีมในเกม แล้วเชื่อมทักษะวางแผนกับงานค้าง','ตำหนิต่อหน้าเพื่อน','แจ้งผู้ปกครองให้ลงโทษ'],1,'เริ่มจาก “สิ่งที่เด็กเก่ง” ไม่ใช่ “การห้าม”'],
+ ['กรณี C1–C2 เพื่อนสนิทชวนกันโดดเรียน วิธีใดได้ผล',['แยกให้อยู่คนละห้อง','ใช้มิตรภาพให้เตือนกันเข้าเรียนและส่งงาน','ห้ามคุยกัน','หักคะแนนทั้งคู่'],1,'การแยกเพื่อนอาจทำลายความไว้วางใจ มิตรภาพจึงเป็นแรงหนุนที่ดีกว่า'],
+ ['ข้อความถึงผู้ปกครองแบบ “1+1” หมายถึงอะไร',['1 ข้อตำหนิ + 1 คำเตือน','1 พัฒนาการที่เห็น + 1 เรื่องที่บ้านช่วยได้','1 คะแนน + 1 การบ้าน','1 ครั้งต่อเทอม + 1 ครั้งต่อปี'],1,'แจ้งข่าวดีควบคู่กับสิ่งที่บ้านช่วยได้ ลดแรงกดดันและสร้างความร่วมมือ'],
+ ['แบบสังเกต EP.2 ได้คะแนน 18 จาก 30 อยู่ในระดับใด',['ปกติ','เฝ้าระวัง','ช่วยเหลือ','ส่งต่อ'],2,'16–22 คะแนน = ช่วยเหลือ ต้องวางแผนช่วยเหลือรายบุคคล'],
+ ['ข้อใด “ไม่ควรทำ”',['ชมพฤติกรรมที่เจาะจง','ตั้งเป้าเล็กที่ทำสำเร็จได้','ตำหนิหรือประจานต่อหน้าเพื่อน','แจ้งข่าวดีถึงผู้ปกครอง'],2,'การตำหนิต่อหน้าเพื่อนทำลายความสัมพันธ์ ซึ่งเป็นหัวใจของการเปลี่ยนแปลง']];
+
+/* ---------- logos & attract ---------- */
+const coinRow=(cls)=>LOGOS.map((l,i)=>`<div class="coin${i==2?' big':''}"><img src="img/${l}.jpg" alt="ตราโรงเรียน"></div>`).join('');
+$('#logos').innerHTML=coinRow();$('#mini').innerHTML=coinRow();
+const show=$('#show'),dots=$('#dots');
+show.innerHTML=SHOW.map((f,i)=>`<div class="card3d ${i?'wait':'in'}"><img src="img/${f}.jpg" alt="ภาพกิจกรรม"></div>`).join('');
+dots.innerHTML=SHOW.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+let si=0;const cards=[...show.children],bg=$('#bgph');bg.style.backgroundImage=`url(img/${SHOW[0]}.jpg)`;
+setInterval(()=>{if(!$('#attract').classList.contains('on'))return;const o=cards[si];o.className='card3d out';si=(si+1)%cards.length;const n=cards[si];n.className='card3d wait';void n.offsetWidth;n.className='card3d in';const im=n.querySelector('img');im.style.animation='none';void im.offsetWidth;im.style.animation='';bg.style.backgroundImage=`url(img/${SHOW[si]}.jpg)`;[...dots.children].forEach((d,i)=>d.classList.toggle('on',i==si));setTimeout(()=>{if(o!==cards[si])o.className='card3d wait'},1500)},5200);
+
+/* ---------- menu ---------- */
+$('#menu').innerHTML=MENU.map(([id,t,s,ic,c,w],i)=>`<button class="tile glass${w?' wide':''}" data-open="${id}" style="animation-delay:${i*.07}s"><span class="n">0${i+1}</span><span class="big3d" style="background:${grad(c)}">${I(ic)}</span><h3>${t}</h3><small>${s}</small></button>`).join('');
+document.querySelectorAll('.tile').forEach(t=>{t.addEventListener('pointermove',e=>{const r=t.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;t.style.transform=`rotateY(${x*14}deg) rotateX(${-y*14}deg)`});t.addEventListener('pointerleave',()=>t.style.transform='')});
+
+/* ---------- navigation ---------- */
+const go=id=>{document.querySelectorAll('.scr').forEach(s=>s.classList.toggle('on',s.id==id))};
+let cur='';
+const open=id=>{cur=id;clearInterval(gT);const m=MENU.find(x=>x[0]==id);$('#pIcon').style.background=grad(m[4]);$('#pIcon').innerHTML=I(m[3]);$('#pTitle').textContent=m[1];$('#pSub').textContent=m[2];
+ const idx=MENU.findIndex(x=>x[0]==id),nx=MENU[(idx+1)%MENU.length];$('#pNextT').textContent=nx[1];$('#pNext').onclick=()=>open(nx[0]);
+ const b=$('#pBody');b.innerHTML=R[id]();b.scrollTop=0;go('page');icons();(A[id]||(()=>{}))();};
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]'),o=e.target.closest('[data-open]');if(o){open(o.dataset.open)}else if(g){go(g.dataset.go)}});
+let idle;const poke=()=>{clearTimeout(idle);idle=setTimeout(()=>go('attract'),120000)};addEventListener('pointerdown',poke,true);poke();
+
+/* ---------- renderers ---------- */
+const R={},A={};
+R.over=()=>`
+<div class="sec"><h3>${I('lightbulb')}แนวคิดหลัก</h3><div class="concept">
+ <div class="glass pop">${I('siren')}<span>มองพฤติกรรมเป็น <b class="gold">“สัญญาณขอความช่วยเหลือ”</b> ไม่ใช่ “ความขี้เกียจ”</span></div>
+ <div class="glass pop" style="animation-delay:.1s">${I('heart')}<span>สัมพันธภาพมาก่อนการแก้ปัญหา : เด็กจะเปลี่ยนเมื่อรู้สึกว่าครู<b class="gold">อยู่ฝ่ายเดียวกัน</b></span></div>
+ <div class="glass pop" style="animation-delay:.2s">${I('flag')}<span>เป้าหมายไม่ใช่แค่ “มาเรียน” แต่ให้ <b class="gold">“เห็นคุณค่าและอยากเรียน”</b></span></div></div></div>
+<div class="sec"><h3>${I('search')}สาเหตุที่พบบ่อย</h3><div class="hint">${I('hand')}แตะการ์ดเพื่อพลิกดูรายละเอียด</div><div class="causes">
+ ${[['clock','เวลาไม่เหมาะสม','เล่นเกม/มือถือจนดึก ตื่นสาย หลับในห้อง','#3b82f6'],['compass','ขาดเป้าหมาย','ไม่เห็นว่าเรียนไปทำไม หมดไฟ เบื่อหน่าย','#a855f7'],['users','เพื่อน / ครอบครัว','ทำตามกลุ่มเพื่อน ปัญหาหรือความกดดันในบ้าน','#10b981'],['frown','ขาดความมั่นใจ','เรียนไม่ทัน งานค้างจนท้อ ถูกเปรียบเทียบ กลัวล้มเหลว','#ef4444']].map(([ic,t,d,c])=>`<button class="cause glass" onclick="this.classList.toggle('f')"><div class="flip"><div class="fa"><span style="color:${c}">${I(ic)}</span><b>${t}</b></div><div class="fb">${d}</div></div></button>`).join('')}</div></div>
+<div class="sec"><h3>${I('sparkles')}สูตรที่ได้ผล 5 ขั้น</h3><div class="formula glass card">
+ ${[['ฟัง','คุยตัวต่อตัว ไม่ตำหนิ'],['หาสาเหตุ','ถามปลายเปิด เริ่มจากสิ่งที่เด็กสนใจ'],['ตกลงร่วม','นักเรียน–ผู้ปกครอง–ครู ฝ่ายละ 1 ข้อ'],['ก้าวเล็ก','แบ่งงานเป็นเป้าหมายรายวัน/สัปดาห์'],['ชม + ติดตาม','ชมทันทีที่เห็นความพยายาม ติดตาม 7/30 วัน']].map(([t,d],i)=>`${i?'<div class="vline"></div>':''}<div class="fstep pop" style="animation-delay:${.15*i}s"><div class="k" style="background:${grad(SC[i])}">${i+1}</div><div><b>${t}</b><span>${d}</span></div></div>`).join('')}</div></div>`;
+
+R.count=()=>`
+<div class="sec glass card"><div class="donut"><svg viewBox="0 0 200 200" width="260" height="260" style="flex:none">${donut()}</svg><div><div style="font:800 110px Prompt;line-height:1;color:#b8860b">57</div><div style="font-size:30px">นักเรียนที่ได้รับการดูแล</div><div class="legend" style="justify-content:flex-start"><span><i style="background:#d4a017"></i>ม.ต้น 35</span><span><i style="background:#1e3a8a"></i>ม.ปลาย 22</span></div></div></div></div>
+<div class="sec"><h3>${I('box')}จำนวนรายโรงเรียน (แตะแท่งกราฟ)</h3><div class="glass card"><div class="bars" id="bars">${SCHOOLS.map(([n,a,b],i)=>`<button class="bcol" data-s="${i}" style="all:unset;display:flex;flex-direction:column;align-items:center;gap:14px;width:150px;cursor:pointer"><div class="bnum">${a+b}</div><div class="prism" data-h="${(a+b)*20}">${a?`<div class="seg3" style="bottom:0;height:${a/(a+b)*100}%">${faces('#d4a017')}</div>`:''}${b?`<div class="seg3" style="bottom:${a/(a+b)*100}%;height:${b/(a+b)*100}%">${faces('#1e3a8a')}</div>`:''}</div><div class="blab">สารสาสน์<br>${n}</div></button>`).join('')}</div><div class="rolebox glass card" id="bdet" style="margin-top:20px;text-align:center">แตะแท่งกราฟเพื่อดูรายละเอียด</div></div></div>
+<div class="sec"><h3>${I('pie-chart')}สาเหตุที่พบโดยรวม (57 คน)</h3><div class="glass card ek">${EK.map(([t,n])=>`<div class="ekr"><div>${t}<div class="bar"><i data-w="${n/30*100}"></i></div></div><b>${n}<small style="display:block;font:500 20px Prompt;color:var(--mute)">${Math.round(n/57*100)}%</small></b></div>`).join('')}<div style="color:var(--mute);font-size:22px">รวม 57 คน · หมวดแรกรวมนักเรียน 25 คนที่คัดกรองตามเกณฑ์ EP.2 ซึ่งรายงานยังไม่ระบุสาเหตุเชิงลึก</div></div></div>`;
+function faces(c){return `<i class="fr" style="background:linear-gradient(180deg,${c},${c}cc)"></i><i class="sd" style="background:${c}"></i><i class="tp" style="background:${c}"></i>`}
+function donut(){const tot=57,a=35;const r=80,L=2*Math.PI*r;return `<circle cx="100" cy="100" r="${r}" fill="none" stroke="#1e3a8a" stroke-width="30"/><circle cx="100" cy="100" r="${r}" fill="none" stroke="#d4a017" stroke-width="30" stroke-dasharray="${a/tot*L} ${L}" transform="rotate(-90 100 100)" stroke-linecap="round"/>`}
+A.count=()=>{setTimeout(()=>{document.querySelectorAll('.prism').forEach(p=>p.style.height=p.dataset.h+'px');document.querySelectorAll('.ekr i').forEach(i=>i.style.width=i.dataset.w+'%')},150);
+ document.querySelectorAll('.bcol').forEach(b=>b.onclick=()=>{document.querySelectorAll('.bcol').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');const [n,a,c]=SCHOOLS[b.dataset.s];const d=$('#bdet');d.innerHTML=`<b class="gold pr" style="font-size:36px">สารสาสน์${n==='เอกตรา'?'':'วิเทศ'}${n}</b><br>ม.ต้น <b>${a}</b> คน · ม.ปลาย <b>${c}</b> คน · รวม <b class="gold">${a+c}</b> คน`;d.classList.remove('pop');void d.offsetWidth;d.classList.add('pop')})};
+
+R.plan=()=>`
+<div class="sec"><h3>${I('orbit')}สัมพันธภาพ 4 ด้าน (แตะแต่ละด้าน)</h3><div class="orbit"><div class="ringo"></div><div class="ctr">นักเรียน<br>EP.2</div>
+ ${ROLES.map(([ic,t,d,c,ang],i)=>{const x=50+Math.cos(ang*Math.PI/180)*37,y=50+Math.sin(ang*Math.PI/180)*36;return `<button class="node" data-r="${i}" style="left:${x}%;top:${y}%;background:${grad(c)}">${I(ic)}<span>${t}</span></button>`}).join('')}</div>
+ <div class="glass card rolebox" id="rdet">แตะวงกลมเพื่อดูบทบาทของแต่ละด้าน</div></div>
+<div class="sec"><h3>${I('shield-plus')}เครือข่ายสนับสนุนพิเศษ</h3><div class="net">${NET.map(([ic,t,d])=>`<div class="glass">${I(ic)}<div><b>${t}</b><span>ใช้เมื่อ : ${d}</span></div></div>`).join('')}</div></div>
+<div class="sec"><h3>${I('filter')}คัดกรองนักเรียน 3 กลุ่ม</h3><div class="tri">${GROUPS.map(([t,c],i)=>`<button data-g="${i}" style="background:${c}33;color:${c}">${t}</button>`).join('')}</div><div class="glass card rolebox" id="gdet" style="margin-top:18px">แตะกลุ่มเพื่อดูวิธีสังเกตและสิ่งที่ต้องทำ</div></div>
+<div class="sec"><h3>${I('calendar-days')}ปฏิทิน ปีการศึกษา 2569 (ก.ค. 69 – ก.พ. 70)</h3><div class="tl">${CAL.map(([m,y],i)=>`<button data-m="${i}"><b>${m}</b><span>${y}</span></button>`).join('')}</div><div class="glass card rolebox" id="mdet"></div></div>
+<div class="sec"><h3>${I('gauge')}ตัวชี้วัด (ผลจริง รร.รังสิต)</h3><div class="kpis">${KPI.map(([t,v,g])=>`<div class="kpi glass"><svg viewBox="0 0 160 160"><circle class="tr" cx="80" cy="80" r="66"/><circle class="vl" cx="80" cy="80" r="66" stroke-dasharray="415" stroke-dashoffset="415" data-v="${v}"/></svg><div><b>${v}%</b><span>${t}<br>${g}</span></div></div>`).join('')}<div class="kpi glass"><div style="font-size:90px;color:#1e3a8a">${I('trending-up')}</div><div><b>เพิ่มขึ้น</b><span>อัตราการส่งงาน</span></div></div></div></div>`;
+A.plan=()=>{const rs=document.querySelectorAll('.node');rs.forEach(n=>n.onclick=()=>{rs.forEach(x=>x.classList.remove('on'));n.classList.add('on');const r=ROLES[n.dataset.r];const d=$('#rdet');d.innerHTML=`<b class="pr" style="color:${r[3]};font-size:36px">${r[1]}</b><br>${r[2]}`;d.classList.remove('pop');void d.offsetWidth;d.classList.add('pop')});rs[0].click();
+ const gs=document.querySelectorAll('[data-g]');gs.forEach(g=>g.onclick=()=>{gs.forEach(x=>x.classList.remove('on'));g.classList.add('on');const [t,c,a,b]=GROUPS[g.dataset.g];const d=$('#gdet');d.innerHTML=`<b class="pr" style="color:${c};font-size:34px">${t}</b><br>${I('eye')} สังเกตจาก : ${a}<br>${I('check-circle')} ต้องทำ : ${b}`;icons();d.classList.remove('pop');void d.offsetWidth;d.classList.add('pop')});gs[2].click();
+ const ms=document.querySelectorAll('[data-m]');ms.forEach(m=>m.onclick=()=>{ms.forEach(x=>x.classList.remove('on'));m.classList.add('on');const [mo,y,t,w]=CAL[m.dataset.m];const d=$('#mdet');d.innerHTML=`<b class="pr gold" style="font-size:36px">${mo} ${y}</b><br>${t}<br><span style="color:var(--mute);font-size:24px">ผู้รับผิดชอบ : ${w}</span>`;d.classList.remove('pop');void d.offsetWidth;d.classList.add('pop')});ms[0].click();
+ setTimeout(()=>document.querySelectorAll('.vl').forEach(c=>c.style.strokeDashoffset=415*(1-c.dataset.v/100)),200)};
+
+R.proc=()=>`
+<div class="sec"><h3>${I('route')}ทำงาน 6 ขั้นตอน</h3><div class="hint">${I('hand')}แตะแต่ละขั้นเพื่อดูวิธีทำ</div><div class="steps">${STEPS.map(([t,ic,w,d],i)=>`<button class="step glass pop" style="animation-delay:${i*.08}s"><div class="top"><div class="num" style="background:${grad(SC[i])}">${i+1}</div><div><h4>${t}</h4><div class="who">${I('user-check')} ${w}</div></div><span class="chev">${I('chevron-down')}</span></div><div class="det"><ul class="dot">${d.map(x=>`<li>${x}</li>`).join('')}</ul></div></button>`).join('')}</div></div>
+<div class="sec"><h3>${I('wrench')}เครื่องมือหยิบไปใช้ได้ทันที</h3><div class="hint">${I('hand')}แตะเพื่อพลิกการ์ด</div><div class="tools">${TOOLS.map(([ic,t,d])=>`<button class="tool glass" onclick="this.classList.toggle('f')"><div class="flip"><div class="fa">${I(ic)}<b class="pr">${t}</b></div><div class="fb">${d}</div></div></button>`).join('')}</div></div>
+<div class="sec"><h3>${I('shield-alert')}ถ้าเจออุปสรรค</h3><div class="net">${[['user-x','ผู้ปกครองมาไม่ได้','ประชุมออนไลน์ โทรศัพท์ หรือเยี่ยมบ้าน'],['briefcase','ครูภาระงานมาก','เน้นกลุ่มต้องช่วยเหลือก่อน ให้กลุ่มงานอภิบาลช่วย'],['repeat','เด็กกลับไปทำแบบเดิม','ติดตาม 7/30 วัน และทบทวนข้อตกลงซ้ำ'],['languages','ไม่เข้าใจภาษาไทย','สอนเสริมหลังเลิกเรียน บัดดี้ เครื่องมือแปล']].map(([ic,t,d])=>`<div class="glass">${I(ic)}<div><b>${t}</b><span>${d}</span></div></div>`).join('')}</div></div>`;
+A.proc=()=>{const ss=document.querySelectorAll('.step');ss.forEach(s=>s.onclick=()=>{const o=s.classList.contains('open');ss.forEach(x=>x.classList.remove('open'));if(!o)s.classList.add('open')});ss[0].classList.add('open')};
+
+R.beh=()=>`
+<div class="sec"><h3>${I('mouse-pointer-click')}เจอพฤติกรรมแบบไหน?</h3><div class="seg" id="bseg">${BEH.map(([t,ic],i)=>`<button data-b="${i}">${t}</button>`).join('')}</div><div class="bh" id="bdet2" style="margin-top:22px"></div></div>
+<div class="sec"><h3>${I('scale')}ควรทำ / ไม่ควรทำ</h3><div class="dd"><div class="glass" style="border-color:#34d39966"><h4 style="color:var(--green)">${I('check-circle-2')} ควรทำ</h4><ul class="dot">${DO.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="glass" style="border-color:#f8717166"><h4 style="color:var(--red)">${I('x-circle')} ไม่ควรทำ</h4><ul class="dot">${DONT.map(x=>`<li>${x}</li>`).join('')}</ul></div></div></div>
+<div class="sec"><h3>${I('users')}บทบาทสั้น ๆ ของแต่ละฝ่าย</h3><div class="roles4">${[['ผู้บริหาร','วางระบบติดตาม ลดงานซ้ำซ้อน จัดเวลาให้ครูคุย 1:1 สนับสนุนแนะแนวอาชีพ'],['ครู','สร้างความสัมพันธ์ หาสาเหตุ แบ่งงานเป็นชิ้นเล็ก ชมความก้าวหน้า สอนแบบ Active Learning'],['ผู้ปกครอง','ชมความพยายามมากกว่าคะแนน ดูแลเวลานอน/มือถือ คุยกับครูสม่ำเสมอ'],['นักเรียน','ตั้งเป้าหมายของตนเอง ทำตามข้อตกลง ขอความช่วยเหลือเมื่อไม่ไหว']].map(([t,d])=>`<div class="glass"><b>${t}</b><span>${d}</span></div>`).join('')}</div></div>`;
+A.beh=()=>{const bs=document.querySelectorAll('[data-b]');bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.classList.remove('on'));b.classList.add('on');const [t,ic,c,tc,p]=BEH[b.dataset.b];$('#bdet2').innerHTML=`<div class="glass card pop"><h4 style="color:var(--orange)">${I(ic)} สาเหตุที่พบบ่อย</h4>${c}</div><div class="glass card pop" style="animation-delay:.1s"><h4 style="color:#c084fc">${I('graduation-cap')} ครูทำได้ทันที</h4><ul class="dot">${tc.split(' · ').map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="glass card pop" style="animation-delay:.2s"><h4 style="color:var(--green)">${I('home')} ขอให้ผู้ปกครอง</h4>${p}</div>`;icons()});bs[0].click()};
+
+R.case=()=>`<div class="ctabs" id="ctabs">${CASES.map((c,i)=>`<button data-c="${i}">กรณี ${c.k}</button>`).join('')}</div><div id="cdet"></div>`;
+A.case=()=>{const ts=document.querySelectorAll('[data-c]');ts.forEach(t=>t.onclick=()=>{ts.forEach(x=>x.classList.remove('on'));t.classList.add('on');caseView(CASES[t.dataset.c])});ts[0].click()};
+let gT;
+function caseView(c){clearInterval(gT);const d=$('#cdet');
+ const top=`<h3 class="pr" style="font-size:40px;margin-top:26px">กรณี ${c.k} : ${c.t}</h3><div style="color:var(--mute);font-size:24px">ใช้รหัสแทนชื่อจริงเพื่อปกปิดข้อมูลส่วนบุคคล</div>`;
+ if(c.kids){d.innerHTML=top+`<div class="noimg glass" style="height:220px">${I('image-off')}<span style="font-size:24px;color:var(--mute)">กรณีนี้ไม่มีภาพประกอบในรายงาน</span></div><div class="kid">${c.kids.map((k,i)=>`<button data-k="${i}"><b>${k[0]}</b><span>${k[1]}</span></button>`).join('')}</div><div class="seg rtabs">${RL.map(([t,ic],i)=>`<button data-rl="${i}">${t}</button>`).join('')}</div><div class="glass card rpanel" id="rp"></div><div class="res"><div class="glass" style="grid-column:span 2;background:rgba(246,195,67,.12);border-color:rgba(246,195,67,.5)"><b class="gold">${I('lightbulb')} นำไปใช้</b>${c.l}</div></div>`;
+  let ki=0,ri=0;const draw=()=>{document.querySelectorAll('[data-k]').forEach((x,i)=>x.classList.toggle('on',i==ki));document.querySelectorAll('[data-rl]').forEach((x,i)=>x.classList.toggle('on',i==ri));const p=$('#rp');p.innerHTML=`<b class="pr gold" style="font-size:30px">${I(RL[ri][1])} บทบาท${RL[ri][0]} · ${c.kids[ki][0]}</b><br>${c.kids[ki][2][ri]}`;icons();p.classList.remove('pop');void p.offsetWidth;p.classList.add('pop')};
+  document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{ki=+b.dataset.k;draw()});document.querySelectorAll('[data-rl]').forEach(b=>b.onclick=()=>{ri=+b.dataset.rl;draw()});draw();icons();return}
+ d.innerHTML=top+`<div class="gal" id="gal">${c.ph.map((p,i)=>`<img src="img/${PH[p][0]}.jpg" class="${i?'':'on'}" alt="">`).join('')}<div class="gc" id="gcap">${PH[c.ph[0]][1]}</div>${c.ph.length>1?`<div class="gn"><button id="gp">${I('chevron-left')}</button><button id="gx">${I('chevron-right')}</button></div>`:''}</div>
+ <div class="prob"><div class="glass"><b>${I('alert-circle')} ปัญหา</b>${c.p}</div><div class="glass"><b style="color:var(--orange)">${I('search')} สาเหตุ</b>${c.c}</div></div>
+ <div class="seg rtabs">${RL.map(([t],i)=>`<button data-rl="${i}">${t}</button>`).join('')}</div><div class="glass card rpanel" id="rp"></div>
+ <div class="res"><div class="glass" style="background:rgba(52,211,153,.12);border-color:rgba(52,211,153,.5)"><b style="color:var(--green)">${I('trending-up')} ผลที่เกิดขึ้น</b>${c.o}</div><div class="glass" style="background:rgba(246,195,67,.12);border-color:rgba(246,195,67,.5)"><b class="gold">${I('lightbulb')} นำไปใช้</b>${c.l}</div></div>`;
+ let gi=0;const imgs=[...d.querySelectorAll('.gal img')];const sh=n=>{gi=(n+imgs.length)%imgs.length;imgs.forEach((m,i)=>m.classList.toggle('on',i==gi));const gc=$('#gcap');if(!gc){clearInterval(gT);return}gc.textContent=PH[c.ph[gi]][1]};
+ if(imgs.length>1){$('#gp').onclick=()=>{sh(gi-1)};$('#gx').onclick=()=>{sh(gi+1)};gT=setInterval(()=>sh(gi+1),4500)}
+ const rb=document.querySelectorAll('[data-rl]');rb.forEach(b=>b.onclick=()=>{rb.forEach(x=>x.classList.remove('on'));b.classList.add('on');const i=+b.dataset.rl;const p=$('#rp');p.innerHTML=`<b class="pr gold" style="font-size:30px">${I(RL[i][1])} บทบาท${RL[i][0]}</b><br>${c.r[i]==='–'?'<span style="color:var(--mute)">กรณีนี้ไม่ได้ใช้เครือข่ายพิเศษ</span>':c.r[i]}`;icons();p.classList.remove('pop');void p.offsetWidth;p.classList.add('pop')});rb[0].click();icons()}
+
+R.obs=()=>`<div class="gauge glass"><svg viewBox="0 0 220 130"><path d="M20 115 A90 90 0 0 1 200 115" fill="none" stroke="rgba(11,31,75,.08)" stroke-width="22" stroke-linecap="round"/><path id="garc" d="M20 115 A90 90 0 0 1 200 115" fill="none" stroke="#34d399" stroke-width="22" stroke-linecap="round" stroke-dasharray="283" stroke-dashoffset="283" style="transition:.6s"/><line id="gnd" x1="110" y1="115" x2="110" y2="40" stroke="#0b1f4b" stroke-width="6" stroke-linecap="round" style="transform-origin:110px 115px;transform:rotate(-90deg);transition:.6s"/><circle cx="110" cy="115" r="10" fill="#d4a017"/></svg><div><b id="gsc">0</b><span style="font-size:30px;color:var(--mute)"> / 30</span><div class="lv" id="glv" style="color:#34d399">ปกติ</div><div class="ad" id="gad">ส่งเสริมและติดตาม</div></div><button class="reset" id="ores">${I('rotate-ccw')}ล้าง</button></div>
+<div class="lvls">${LV.map(([a,b,t,c])=>`<div style="background:${c}"><b>${t}</b>${a}–${b}</div>`).join('')}</div>
+<div class="hint" style="margin-top:20px">${I('hand')}0 = ไม่เคยพบ · 1 = ครั้งคราว · 2 = ค่อนข้างบ่อย · 3 = เป็นประจำ</div>
+<div class="obs">${OBS.map((t,i)=>`<div class="oi glass"><div class="q">${i+1}</div><p>${t}</p><div class="sc" data-o="${i}">${[0,1,2,3].map(v=>`<button data-v="${v}" class="${v?'':'on'}" style="--c:${['#cbd5e1','#fde68a','#fdba74','#fca5a5'][v]}">${v}</button>`).join('')}</div></div>`).join('')}</div>
+<p style="color:var(--mute);font-size:22px;margin-top:20px">แบบสังเกตเป็นสัญญาณเพื่อการเฝ้าระวัง ไม่ใช่เครื่องมือวินิจฉัย ควรพิจารณาจากหลายสถานการณ์และหลายฝ่าย</p>`;
+A.obs=()=>{const sc=Array(10).fill(0);const upd=()=>{const t=sc.reduce((a,b)=>a+b,0);const l=LV.find(x=>t>=x[0]&&t<=x[1]);$('#gsc').textContent=t;$('#glv').textContent=l[2];$('#glv').style.color=l[3];$('#gad').textContent=l[4];$('#garc').style.strokeDashoffset=283*(1-t/30);$('#garc').style.stroke=l[3];$('#gnd').style.transform=`rotate(${-90+t/30*180}deg)`};
+ document.querySelectorAll('.sc').forEach(g=>g.querySelectorAll('button').forEach(b=>b.onclick=()=>{g.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');sc[g.dataset.o]=+b.dataset.v;upd()}));
+ $('#ores').onclick=()=>{sc.fill(0);document.querySelectorAll('.sc').forEach(g=>g.querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on',i==0)));upd()};upd()};
+
+let qi=0,qs=0,qlock=false;
+R.quiz=()=>`<div class="qwrap" id="qz"></div>`;
+A.quiz=()=>{qi=0;qs=0;quiz()};
+function quiz(){const z=$('#qz');qlock=false;
+ if(qi>=QZ.length){const st=qs>=9?3:qs>=6?2:qs>=3?1:0;z.innerHTML=`<div class="result glass pop"><div class="trophy">${I(st==3?'trophy':st==2?'medal':'award')}</div><div class="stars">${'★'.repeat(st)}<span style="opacity:.2">${'★'.repeat(3-st)}</span></div><h3>${['ลองอีกครั้งนะ!','ดีมาก!','เยี่ยมมาก!','สุดยอด! เข้าใจครบถ้วน'][st]}</h3><div class="sc2">${qs}/10</div><p style="font-size:30px;color:var(--mute)">${st==3?'คุณพร้อมนำแนวทาง EP.2 ไปใช้ดูแลนักเรียนแล้ว':'ลองกลับไปสำรวจหัวข้อต่าง ๆ แล้วทดสอบใหม่'}</p><button class="qnext" id="qre">${I('rotate-ccw')} ทำแบบทดสอบอีกครั้ง</button><button class="qnext" style="background:#fff;color:var(--ink);border:1px solid var(--line)" data-go="home">${I('layout-grid')} กลับเมนู</button></div>`;icons();$('#qre').onclick=()=>{qi=0;qs=0;quiz()};if(st>=2)confetti();return}
+ const [q,o,a,ex]=QZ[qi];
+ z.innerHTML=`<div class="qbar"><i style="width:${qi/QZ.length*100}%"></i></div><div class="qmeta"><span>ข้อ ${qi+1} / ${QZ.length}</span><span>${I('star')} คะแนน ${qs}</span></div><div class="qcard glass pop"><h3>${q}</h3><div class="opts">${o.map((x,i)=>`<button data-a="${i}"><i>${'กขคง'[i]}</i><span>${x}</span></button>`).join('')}</div><div id="qfb"></div></div>`;icons();
+ z.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>{if(qlock)return;qlock=true;const i=+b.dataset.a,ok=i===a;if(ok)qs++;z.querySelectorAll('[data-a]').forEach(x=>{const j=+x.dataset.a;if(j===a)x.classList.add('ok');else if(j===i)x.classList.add('no')});
+  $('#qfb').innerHTML=`<div class="fb2 pop" style="background:${ok?'rgba(52,211,153,.15)':'rgba(255,107,107,.15)'}"><b class="pr" style="color:${ok?'var(--green)':'var(--red)'};font-size:32px">${ok?'ถูกต้อง!':'ยังไม่ใช่'}</b><br>${ex}</div><button class="qnext pop">${qi==QZ.length-1?'ดูผลลัพธ์':'ข้อต่อไป'} ${I('arrow-right')}</button>`;icons();$('#qfb .qnext').onclick=()=>{qi++;quiz()}})}
+function confetti(){const c=$('#conf');c.innerHTML=Array.from({length:120},()=>`<i style="left:${Math.random()*100}%;background:${['#f6c343','#38bdf8','#ef4444','#34d399','#a855f7','#fff'][Math.random()*6|0]};animation-duration:${2.5+Math.random()*2.5}s;animation-delay:${Math.random()*.8}s"></i>`).join('');setTimeout(()=>c.innerHTML='',6000)}
+
+$('#attract').addEventListener('click',()=>go('home'));
+icons();
+}
+</script>
+</body>
+</html>
