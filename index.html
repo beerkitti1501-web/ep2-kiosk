@@ -34,7 +34,7 @@ button:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
 
 <!-- ================= ATTRACT ================= -->
 <style>
-#attract{display:flex;flex-direction:column;align-items:center;padding:70px 60px 60px}
+#attract{display:flex;flex-direction:column;align-items:center;padding:64px 60px 84px}
 .bgph{position:absolute;inset:0;background-size:cover;background-position:center;filter:blur(50px) saturate(1.2);opacity:.22;transform:scale(1.2);transition:background-image 1.2s}
 .logos{position:relative;display:flex;align-items:center;justify-content:center;gap:22px;perspective:900px;z-index:2}
 .coin{width:150px;height:150px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 22px 40px -14px rgba(11,31,75,.55),0 0 0 5px #ecd58c,inset 0 -8px 16px rgba(0,0,0,.06);animation:bob 5s ease-in-out infinite;overflow:hidden}
@@ -47,31 +47,35 @@ button:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
 .ttl{position:relative;z-index:2;text-align:center;margin-top:16px}
 .ttl h1{font-size:70px;font-weight:800;background:linear-gradient(180deg,#1e3a8a,#0b1f4b);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ttl .ep{display:inline-flex;align-items:center;gap:18px;margin-top:22px;padding:14px 34px;border-radius:999px;background:linear-gradient(90deg,#0b1f4b,#1e3a8a);color:#f6d56b;font:700 40px "Prompt";box-shadow:0 14px 40px -12px rgba(11,31,75,.8),0 0 0 3px #d4a017}
-.show{position:relative;z-index:2;width:960px;height:720px;margin-top:56px;perspective:2000px}
+.show{position:relative;z-index:2;width:960px;height:720px;margin-top:44px;perspective:2000px}
 .card3d{position:absolute;inset:0;border-radius:40px;overflow:hidden;box-shadow:0 50px 80px -30px rgba(11,31,75,.7),0 0 0 6px #fff,0 0 0 9px #d4a017;transform-origin:50% 50%;transition:transform 1.4s cubic-bezier(.2,.8,.2,1),opacity 1.4s}
-.card3d img{width:100%;height:100%;object-fit:cover;animation:kb 7s ease-out both}
+.card3d img{width:100%;height:100%;object-fit:cover;animation:kb 7s ease-out both;pointer-events:none;-webkit-user-drag:none}
+.show{touch-action:pan-y;cursor:grab}
+.card3d.outl{transform:rotateY(-70deg) translateX(-400px) translateZ(-500px);opacity:0}
+.card3d.waitr{transform:rotateY(70deg) translateX(400px) translateZ(-500px);opacity:0}
+.swipe{position:relative;z-index:2;margin-top:18px;display:flex;gap:12px;align-items:center;color:var(--mute);font-size:24px}
 @keyframes kb{from{transform:scale(1.15)}to{transform:scale(1)}}
 .card3d.in{transform:rotateY(0) rotateX(4deg);opacity:1}
 .card3d.out{transform:rotateY(70deg) translateX(400px) translateZ(-500px);opacity:0}
 .card3d.wait{transform:rotateY(-70deg) translateX(-400px) translateZ(-500px);opacity:0}
 .cap{position:absolute;left:0;right:0;bottom:0;padding:90px 40px 30px;background:linear-gradient(transparent,rgba(3,8,23,.92));font:500 28px "Prompt"}
 .dots{position:relative;z-index:2;display:flex;gap:12px;margin-top:34px}.dots i{width:14px;height:14px;border-radius:9px;background:rgba(11,31,75,.18);transition:.4s}.dots i.on{width:46px;background:var(--goldg)}
-.chips{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;width:100%;margin-top:44px}
+.chips{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;width:100%;margin-top:30px}
 .chip{padding:24px;text-align:center}.chip b{display:block;font:800 66px "Prompt";background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}.chip span{color:var(--mute);font-size:26px}
 .tap{position:relative;z-index:2;margin-top:auto;display:flex;align-items:center;gap:24px;padding:28px 56px;border-radius:999px;background:var(--goldg);color:#0b1f4b;font:700 40px "Prompt";box-shadow:0 0 0 0 rgba(212,160,23,.6);animation:pulse 2.2s infinite}
 .tap .ic{font-size:52px;animation:tapf 1.1s ease-in-out infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 36px rgba(212,160,23,0)}100%{box-shadow:0 0 0 0 rgba(212,160,23,0)}}
 @keyframes tapf{50%{transform:translateY(8px) scale(.9)}}
 </style>
-<section id="attract" class="scr on" data-go="home">
+<section id="attract" class="scr on">
   <div class="bgph" id="bgph"></div>
   <div class="logos" id="logos"></div>
   <div class="kick">เครือข่ายโรงเรียนสารสาสน์ · ปีการศึกษา 2569</div>
   <div class="ttl"><h1>การอภิบาลด้วย<br>สัมพันธภาพ 4 ด้าน</h1><div class="ep"><span class="ic" data-i="book-x"></span>EP.2 ไม่ให้ความสำคัญกับการเรียน</div></div>
   <div class="show" id="show"></div>
-  <div class="dots" id="dots"></div>
+  <div class="dots" id="dots"></div><div class="swipe"><span class="ic" data-i="move-horizontal"></span>ปัดซ้าย–ขวาเพื่อเลื่อนภาพ</div>
   <div class="chips"><div class="chip glass"><b>5</b><span>โรงเรียน</span></div><div class="chip glass"><b>57</b><span>นักเรียนที่ดูแล</span></div><div class="chip glass"><b>4</b><span>กรณีศึกษา</span></div></div>
-  <button class="tap" id="tapStart"><span class="ic" data-i="pointer"></span>แตะหน้าจอเพื่อเริ่มชม</button>
+  <button class="tap" id="tapStart"><span class="ic" data-i="pointer"></span>แตะที่ใดก็ได้เพื่อเริ่มชม</button>
 </section>
 
 <!-- ================= HOME ================= -->
@@ -285,7 +289,13 @@ const show=$('#show'),dots=$('#dots');
 show.innerHTML=SHOW.map((f,i)=>`<div class="card3d ${i?'wait':'in'}"><img src="img/${f}.jpg" alt="ภาพกิจกรรม"></div>`).join('');
 dots.innerHTML=SHOW.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
 let si=0;const cards=[...show.children],bg=$('#bgph');bg.style.backgroundImage=`url(img/${SHOW[0]}.jpg)`;
-setInterval(()=>{if(!$('#attract').classList.contains('on'))return;const o=cards[si];o.className='card3d out';si=(si+1)%cards.length;const n=cards[si];n.className='card3d wait';void n.offsetWidth;n.className='card3d in';const im=n.querySelector('img');im.style.animation='none';void im.offsetWidth;im.style.animation='';bg.style.backgroundImage=`url(img/${SHOW[si]}.jpg)`;[...dots.children].forEach((d,i)=>d.classList.toggle('on',i==si));setTimeout(()=>{if(o!==cards[si])o.className='card3d wait'},1500)},5200);
+const slide=(dir=1)=>{const o=cards[si];o.className='card3d '+(dir>0?'out':'outl');si=(si+dir+cards.length)%cards.length;const n=cards[si];n.className='card3d '+(dir>0?'wait':'waitr');void n.offsetWidth;n.className='card3d in';const im=n.querySelector('img');im.style.animation='none';void im.offsetWidth;im.style.animation='';bg.style.backgroundImage=`url(img/${SHOW[si]}.jpg)`;[...dots.children].forEach((d,i)=>d.classList.toggle('on',i==si));setTimeout(()=>{if(o!==cards[si])o.className='card3d wait'},1500)};
+let auto=setInterval(()=>{if($('#attract').classList.contains('on'))slide(1)},5200);
+let sx=null,swiped=false;
+show.addEventListener('pointerdown',e=>{sx=e.clientX;swiped=false});
+show.addEventListener('pointermove',e=>{if(sx===null||swiped)return;const dx=(e.clientX-sx)/parseFloat(getComputedStyle(st).getPropertyValue('--s')||1);if(Math.abs(dx)>70){swiped=true;slide(dx<0?1:-1);clearInterval(auto);auto=setInterval(()=>{if($('#attract').classList.contains('on'))slide(1)},5200)}});
+addEventListener('pointerup',()=>{sx=null});addEventListener('pointercancel',()=>{sx=null});
+show.addEventListener('dragstart',e=>e.preventDefault());
 
 /* ---------- menu ---------- */
 $('#menu').innerHTML=MENU.map(([id,t,s,ic,c,w],i)=>`<button class="tile glass${w?' wide':''}" data-open="${id}" style="animation-delay:${i*.07}s"><span class="n">0${i+1}</span><span class="big3d" style="background:${grad(c)}">${I(ic)}</span><h3>${t}</h3><small>${s}</small></button>`).join('');
@@ -382,7 +392,7 @@ function quiz(){const z=$('#qz');qlock=false;
   $('#qfb').innerHTML=`<div class="fb2 pop" style="background:${ok?'rgba(52,211,153,.15)':'rgba(255,107,107,.15)'}"><b class="pr" style="color:${ok?'var(--green)':'var(--red)'};font-size:32px">${ok?'ถูกต้อง!':'ยังไม่ใช่'}</b><br>${ex}</div><button class="qnext pop">${qi==QZ.length-1?'ดูผลลัพธ์':'ข้อต่อไป'} ${I('arrow-right')}</button>`;icons();$('#qfb .qnext').onclick=()=>{qi++;quiz()}})}
 function confetti(){const c=$('#conf');c.innerHTML=Array.from({length:120},()=>`<i style="left:${Math.random()*100}%;background:${['#f6c343','#38bdf8','#ef4444','#34d399','#a855f7','#fff'][Math.random()*6|0]};animation-duration:${2.5+Math.random()*2.5}s;animation-delay:${Math.random()*.8}s"></i>`).join('');setTimeout(()=>c.innerHTML='',6000)}
 
-$('#attract').addEventListener('click',()=>go('home'));
+$('#attract').addEventListener('click',()=>{if(swiped){swiped=false;return}go('home')});
 icons();
 }
 </script>
