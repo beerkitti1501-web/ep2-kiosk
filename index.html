@@ -5,8 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EP.2 สัมพันธภาพ 4 ด้าน</title>
 <meta name="claude:search" content="Interactive kiosk presentation for a portrait 1080x1920 TV about school student care using four-way relationships for students who do not value learning (EP.2). Visitors tap 3D cards to explore student counts, plans, a six-step process, behavior guidance, case studies with photos, an interactive observation form and a quiz. Dark navy and gold glass design with an animated attract screen of activity photos.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700;800&family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="fonts/fonts.css">
 <style>
 :root{color-scheme:light;--bg:#fff;--deep:#0b1f4b;--blue:#1e3a8a;--sky:#2563eb;--gold:#b8860b;--gold2:#c9a227;--goldg:linear-gradient(135deg,#f9e28b,#d4a017 55%,#a8780a);--ink:#0b1f4b;--mute:#5b6b8c;--glass:#f4f6fb;--line:rgba(201,162,39,.4);--red:#ff6b6b;--green:#34d399;--orange:#fb923c}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
@@ -238,12 +237,12 @@ ul.dot{margin:0;padding-left:1.1em}ul.dot li{margin:6px 0}
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="kg"><stop offset="0" stop-color="#f6c343"/><stop offset="1" stop-color="#ff8a00"/></linearGradient></defs></svg>
 </div>
 
-<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script src="vendor/lucide.min.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s), st=$('#stage');
 const fit=()=>st.style.setProperty('--s',Math.min(innerWidth/1080,innerHeight/1920));addEventListener('resize',fit);fit();
-const icons=()=>{try{document.querySelectorAll('[data-i]').forEach(e=>{if(!e.dataset.done){e.innerHTML='<i data-lucide="'+e.dataset.i+'"></i>';e.dataset.done=1}});lucide.createIcons({attrs:{'stroke-width':2}})}catch(e){}};
+const icons=()=>{try{document.querySelectorAll('[data-i]').forEach(e=>{if(!e.dataset.done){e.innerHTML='<i data-lucide="'+e.dataset.i+'"></i>';e.dataset.done=1}});lucide.createIcons({icons:lucide.icons,attrs:{'stroke-width':2}})}catch(e){}};
 const I=n=>`<span class="ic" data-i="${n}"></span>`;
 
 /* ---------- data ---------- */
@@ -270,7 +269,7 @@ const CAL=[['ก.ค.','69','ชี้แจงครู เตรียมเ�
 const KPI=[['เข้าชั้นเรียนดีขึ้น',75,'เป้า 70%'],['แก้ 0 และ ร สำเร็จ',88.89,'เป้า 80%'],['ผู้ปกครองเข้าร่วม',100,'เป้า 90%']];
 const STEPS=[['สังเกต','eye','ครูที่ปรึกษา + ครูประจำวิชา · ทุกสัปดาห์',['ดูการมาเรียน งาน ผลการเรียน (Early Warning)','ใช้แบบสังเกต EP.2']],['คุยหาสาเหตุ','message-circle','ครูที่ปรึกษา · สัปดาห์แรก',['คุยตัวต่อตัว เริ่มจากเรื่องที่เด็กสนใจ','ฟังโดยไม่ตัดสิน อย่าด่วนสรุปว่าขี้เกียจ']],['ติดต่อผู้ปกครอง','phone','ครูที่ปรึกษา',['แจ้งเรื่องดีก่อน แล้วจึงแจ้งข้อกังวล','มาไม่ได้ ใช้ออนไลน์ โทรศัพท์ หรือเยี่ยมบ้าน']],['ประชุมและทำข้อตกลง','handshake','นักเรียน + ผู้ปกครอง + ครู',['เริ่มจากจุดเด่นของเด็ก ชวนมองอนาคต','ทุกฝ่ายตกลง 1 ข้อที่วัดผลได้']],['ช่วยเหลือ','life-buoy','ครูประจำวิชา + ครูที่ปรึกษา',['แผนรายบุคคล แบ่งงานค้างเป็นชิ้นเล็ก','สอนซ่อมเสริม แก้ 0/ร ส่งต่อนักจิตฯ ถ้าเสี่ยงสูง']],['ติดตามและชม','trending-up','7 วัน → 30 วัน → สิ้นภาคเรียน',['ชมทันทีเมื่อดีขึ้น ไม่ดีขึ้นให้ปรับข้อตกลง','ทีมอภิบาลประชุมทุก 2 สัปดาห์']]];
 const SC=['#0b1f4b','#1e3a8a','#2563eb','#0ea5e9','#c9a227','#b8860b'];
-const TOOLS=[['mail-heart','ข้อความถึงผู้ปกครอง “1+1”','สัปดาห์ละ 1–2 ครั้ง : 1 พัฒนาการที่เห็น + 1 เรื่องที่บ้านช่วยได้'],['target','Weekly Micro-Goal','เป้าเล็ก 1 สัปดาห์ เช่น มาเรียนต่อเนื่องเพิ่มทีละ 1–2 วัน หรือส่งงานหลัก 1 ชิ้น'],['battery-medium','Check-in พลังใจ 1 นาที','ให้นักเรียนชี้ระดับพลังใจ 1–5 ทุกเช้า แยก “เหนื่อยกาย/เหนื่อยใจ”'],['armchair','Safe Corner','มุมพัก 5–10 นาทีเมื่อรู้สึกท่วมท้นจนเรียนไม่ไหว'],['list-checks','รายการงานค้าง','เขียนงานค้างทั้งหมด เรียงลำดับ แล้วแบ่งเป็นเป้าหมายรายวัน'],['users-round','บันทึกคู่หูเพื่อน','ให้เพื่อนสนิทเตือนกันเข้าเรียน/ส่งงาน และบันทึกร่วมกันทุกวัน']];
+const TOOLS=[['mail','ข้อความถึงผู้ปกครอง “1+1”','สัปดาห์ละ 1–2 ครั้ง : 1 พัฒนาการที่เห็น + 1 เรื่องที่บ้านช่วยได้'],['target','Weekly Micro-Goal','เป้าเล็ก 1 สัปดาห์ เช่น มาเรียนต่อเนื่องเพิ่มทีละ 1–2 วัน หรือส่งงานหลัก 1 ชิ้น'],['battery-medium','Check-in พลังใจ 1 นาที','ให้นักเรียนชี้ระดับพลังใจ 1–5 ทุกเช้า แยก “เหนื่อยกาย/เหนื่อยใจ”'],['armchair','Safe Corner','มุมพัก 5–10 นาทีเมื่อรู้สึกท่วมท้นจนเรียนไม่ไหว'],['list-checks','รายการงานค้าง','เขียนงานค้างทั้งหมด เรียงลำดับ แล้วแบ่งเป็นเป้าหมายรายวัน'],['users-round','บันทึกคู่หูเพื่อน','ให้เพื่อนสนิทเตือนกันเข้าเรียน/ส่งงาน และบันทึกร่วมกันทุกวัน']];
 const BEH=[['มาแต่ไม่เข้าห้อง','door-open','เรียนไม่ทันบางวิชา ตามเพื่อน หลบเรื่องงานค้าง','คุยส่วนตัว ไม่ตำหนิต่อหน้าเพื่อน · ต้อนรับเมื่อกลับเข้าห้อง มอบหน้าที่เล็ก ๆ','รับข้อมูลจากครู คุยด้วยความเข้าใจ'],['ขาดเรียนบ่อย','calendar-x','นอนดึก ปัญหาบ้าน ไม่เห็นค่าการเรียน','โทรหาตั้งแต่วันแรกที่ขาด · ทักทายด้วยความยินดีเมื่อกลับมา · เยี่ยมบ้านถ้าขาดต่อเนื่อง','คุมเวลานอนและมือถือ แจ้งครูทุกครั้งที่หยุด'],['ไม่ส่งงาน','file-x','ไม่เข้าใจเนื้อหา งานค้างมากจนท้อ','ทำรายการงานค้าง แบ่งเป้าหมายรายวัน · จัดเวลาทำงานที่โรงเรียน ชมทุกครั้งที่ส่ง','จัดมุมทำงานที่บ้าน ถามความคืบหน้า'],['ไม่สนใจ / หลับ','moon','เล่นเกมดึก ขาดเป้าหมาย ไม่เห็นว่าเรียนแล้วได้อะไร','เชื่อมบทเรียนกับสิ่งที่เด็กสนใจ · ส่งครูแนะแนวสำรวจอาชีพ','คุยเรื่องความฝัน ตกลงเวลามือถือด้วยเหตุผล'],['ผลการเรียน 0 / ร','alert-triangle','งานค้าง ไม่รู้ขั้นตอน ไม่กล้าคุยกับครู','พาไปพบครูประจำวิชาครั้งแรก · ทำแผนแก้รายวิชา ติดตามรายสัปดาห์','ให้กำลังใจ ไม่เปรียบเทียบกับคนอื่น']];
 const DO=['ฟังก่อนสอน','ชมพฤติกรรมที่เจาะจง เช่น “วันนี้มาตรงเวลา”','ตั้งเป้าเล็กที่ทำสำเร็จได้','แจ้งข่าวดีถึงผู้ปกครองด้วย','ใช้จุดแข็งเดิมของเด็ก','ใช้มิตรภาพให้เพื่อนเตือนกัน'];
 const DONT=['ตำหนิหรือประจานต่อหน้าเพื่อน','ด่วนสรุปว่าเด็กขี้เกียจ','เปรียบเทียบกับพี่น้องหรือเพื่อน','สั่งห้ามเล่นเกมทันทีโดยไม่คุยเหตุผล','แยกเพื่อนสนิทออกจากกันโดยไม่อธิบาย','ใช้ Early Warning เพื่อจับผิด'];
