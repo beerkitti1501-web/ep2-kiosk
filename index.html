@@ -58,7 +58,7 @@ button:focus-visible{outline:4px solid var(--gold);outline-offset:4px}
 .card3d.out{transform:rotateY(70deg) translateX(400px) translateZ(-500px);opacity:0}
 .card3d.wait{transform:rotateY(-70deg) translateX(-400px) translateZ(-500px);opacity:0}
 .cap{position:absolute;left:0;right:0;bottom:0;padding:90px 40px 30px;background:linear-gradient(transparent,rgba(3,8,23,.92));font:500 28px "Prompt"}
-.dots{position:relative;z-index:2;display:flex;gap:12px;margin-top:34px}.dots i{width:14px;height:14px;border-radius:9px;background:rgba(11,31,75,.18);transition:.4s}.dots i.on{width:46px;background:var(--goldg)}
+.dots{position:relative;z-index:2;display:flex;gap:8px;margin-top:34px}.dots i{width:12px;height:12px;border-radius:9px;background:rgba(11,31,75,.18);transition:.4s}.dots i.on{width:46px;background:var(--goldg)}
 .chips{position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;width:100%;margin-top:30px}
 .chip{padding:24px;text-align:center}.chip b{display:block;font:800 66px "Prompt";background:var(--goldg);-webkit-background-clip:text;background-clip:text;color:transparent}.chip span{color:var(--mute);font-size:26px}
 .tap{position:relative;z-index:2;margin-top:auto;display:flex;align-items:center;gap:24px;padding:28px 56px;border-radius:999px;background:var(--goldg);color:#0b1f4b;font:700 40px "Prompt";box-shadow:0 0 0 0 rgba(212,160,23,.6);animation:pulse 2.2s infinite}
@@ -247,7 +247,7 @@ const I=n=>`<span class="ic" data-i="${n}"></span>`;
 
 /* ---------- data ---------- */
 const LOGOS=['lg-pathum','lg-rangsit','lg-center','lg-flag','lg-lily'];
-const SHOW=['ph10','ph1','ph11','ph3','ph12','ph4','ph13','ph7','ph14','ph2','ph5','ph8','ph6','ph9'];
+const SHOW=['ph15','ph10','ph16','ph1','ph17','ph11','ph18','ph3','ph19','ph12','ph20','ph4','ph21','ph13','ph22','ph7','ph23','ph14','ph24','ph2','ph25','ph5','ph26','ph8','ph27','ph6','ph28','ph9','ph29','ph30'];
 const PH=[['ph1','ครูกลุ่มงานอภิบาลฯ พูดคุยกับนักเรียนเป็นรายบุคคล'],['ph2','สร้างความไว้วางใจก่อนแก้ปัญหา'],['ph3','ประชุมร่วมนักเรียน ผู้ปกครอง และคณะครู'],['ph4','ครูพูดคุยกับนักเรียนและผู้ปกครอง'],['ph5','จัดทำข้อตกลงร่วม 3 ฝ่าย'],['ph6','ใช้มิตรภาพเป็นแรงหนุน'],['ph7','ผู้ปกครองร่วมแสดงความคิดเห็น'],['ph8','วางแผนแก้ไขผลการเรียนร่วมกัน'],['ph9','ติดตามความก้าวหน้าใกล้ชิด']];
 const C={a:'#d4a017',b:'#1e3a8a',c:'#2563eb',d:'#0b1f4b',e:'#b8860b',f:'#1d4ed8',g:'#c9a227',h:'#0ea5e9'};
 const grad=c=>`linear-gradient(145deg,${c},${c}99)`;
